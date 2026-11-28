@@ -1,8 +1,8 @@
 import { defineConfig } from 'vite';
 import tailwindcss from '@tailwindcss/vite';
 
-export default defineConfig(({ command }) => ({
-  base: command === 'build' ? './' : '/',
+export default defineConfig({
+  base: '/',
   server: {
     port: 5173,
     host: true,
@@ -22,4 +22,4 @@ export default defineConfig(({ command }) => ({
       }
     }
   }
-}));
+});
