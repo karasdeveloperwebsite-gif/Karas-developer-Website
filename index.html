@@ -1,0 +1,2666 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Karas Ashraf Yaqoub | Full-Stack Web Developer</title>
+  <meta name="description" content="Karas Ashraf Yaqoub is a Full-Stack Web Developer specializing in building complete web applications, modern websites, administrative dashboards, and integrated management systems.">
+  <meta name="author" content="Karas Ashraf Yaqoub">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://karasdev.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://karasdev.com/">
+  <meta property="og:title" content="Karas Ashraf Yaqoub | Full-Stack Web Developer">
+  <meta property="og:description" content="Full-Stack Web Developer specializing in complete web applications, modern websites, administrative dashboards, and integrated management systems.">
+  <meta property="og:image" content="https://karasdev.com/og-image.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_AR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Karas Ashraf Yaqoub | Full-Stack Web Developer">
+  <meta name="twitter:description" content="Full-Stack Web Developer specializing in complete web applications, modern websites, administrative dashboards, and integrated management systems.">
+  <meta name="twitter:image" content="https://karasdev.com/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- Typography: Inter & Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="./src/css/style.css">
+
+  <!-- Structured Data: Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://karasdev.com/#person",
+        "name": "Karas Ashraf Yaqoub",
+        "jobTitle": "Full-Stack Web Developer",
+        "url": "https://karasdev.com/",
+        "sameAs": [
+          "https://github.com/karas-ashraf",
+          "https://linkedin.com/in/karas-ashraf"
+        ],
+        "knowsAbout": [
+          "Full-Stack Web Development",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "Tailwind CSS",
+          "Alpine.js",
+          "Livewire",
+          "Next.js",
+          "PHP",
+          "Laravel",
+          "MySQL",
+          "Node.js",
+          "Express.js",
+          "NoSQL",
+          "OOP",
+          "REST APIs",
+          "SOLID Principles",
+          "Design Patterns",
+          "Database Design",
+          "Clean Code"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://karasdev.com/#website",
+        "url": "https://karasdev.com/",
+        "name": "Karas Ashraf Yaqoub - Full-Stack Web Developer",
+        "publisher": {
+          "@id": "https://karasdev.com/#person"
+        },
+        "inLanguage": ["en", "ar"]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body class="bg-[#171A20] text-[#F5F1E8] antialiased selection:bg-[#E8B84A]/25 selection:text-[#E8B84A] min-h-screen flex flex-col relative overflow-x-hidden">
+
+  <!-- Ambient Background Grids & Gold Lighting -->
+  <div class="fixed inset-0 bg-grid-pattern pointer-events-none z-0 opacity-40"></div>
+  <div class="fixed inset-0 hero-mesh pointer-events-none z-0"></div>
+
+  <!-- NAVIGATION BAR -->
+  <header id="main-navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 py-4 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#home" class="flex items-center gap-2 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E8B84A] rounded-lg p-1">
+        <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-[#E8B84A] to-[#B77B37] flex items-center justify-center font-mono font-bold text-[#171A20] text-sm shadow-md shadow-[#E8B84A]/20 group-hover:scale-105 transition-transform">
+          K
+        </span>
+        <span class="font-extrabold text-xl tracking-wider text-[#F5F1E8]">
+          KARAS<span class="text-[#E8B84A] font-black">.</span>
+        </span>
+      </a>
+
+      <!-- Desktop Nav Items -->
+      <nav class="hidden xl:flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#1E222A]/90 border border-[#353A43] backdrop-blur-md shadow-inner text-xs lg:text-sm font-medium">
+        <a href="#home" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_home">Home</a>
+        <a href="#about" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_about">About</a>
+        <a href="#services" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_services">Services</a>
+        <a href="#skills" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_skills">Skills</a>
+        <a href="#projects" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_projects">Projects</a>
+        <a href="#events" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_events">Events & Community</a>
+        <a href="#github" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_github">GitHub</a>
+        <a href="#process" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_process">Process</a>
+        <a href="#contact" class="nav-link px-3 py-1.5 rounded-full text-[#A8ADB7] hover:text-[#F5F1E8] transition-colors" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <!-- Desktop Action Buttons -->
+      <div class="hidden md:flex items-center gap-2.5">
+        <!-- Social Profiles -->
+        <a href="https://www.linkedin.com/in/karas-developer-website-83bb84452/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg text-[#A8ADB7] hover:text-[#E8B84A] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A]/40 transition-colors" title="LinkedIn Profile" aria-label="LinkedIn">
+          <i data-lucide="linkedin" class="w-4 h-4"></i>
+        </a>
+        <a href="https://www.facebook.com/karaas.ashraf/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg text-[#A8ADB7] hover:text-[#E8B84A] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A]/40 transition-colors" title="Facebook Profile" aria-label="Facebook">
+          <i data-lucide="facebook" class="w-4 h-4"></i>
+        </a>
+        <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg text-[#A8ADB7] hover:text-[#E8B84A] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A]/40 transition-colors" title="GitHub Profile" aria-label="GitHub">
+          <i data-lucide="github" class="w-4 h-4"></i>
+        </a>
+
+        <!-- Resume Trigger -->
+        <button type="button" class="open-resume-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A] hover:text-[#E8B84A] transition-all cursor-pointer">
+          <i data-lucide="file-text" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+          <span data-i18n="nav_resume">Resume</span>
+        </button>
+
+        <!-- Language Switcher -->
+        <button type="button" class="lang-switcher-btn flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold uppercase tracking-wider text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A] hover:text-[#E8B84A] transition-all cursor-pointer">
+          <i data-lucide="globe" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+          <span data-i18n="nav_lang">عربي</span>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#contact" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs lg:text-sm font-bold bg-[#E8B84A] hover:bg-[#d6a538] text-[#171A20] shadow-md shadow-[#E8B84A]/20 transition-all hover:shadow-[#E8B84A]/30 hover:-translate-y-0.5">
+          <span data-i18n="nav_cta">Let's Talk</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+        </a>
+      </div>
+
+      <!-- Mobile Controls Button -->
+      <div class="flex xl:hidden items-center gap-2">
+        <button type="button" class="open-resume-btn p-2 rounded-lg text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] text-xs font-semibold flex items-center gap-1">
+          <i data-lucide="file-text" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+          <span data-i18n="nav_resume">CV</span>
+        </button>
+        <button type="button" class="lang-switcher-btn p-2 rounded-lg text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] text-xs font-semibold">
+          <span data-i18n="nav_lang">عربي</span>
+        </button>
+        <button id="mobile-menu-toggle" type="button" aria-label="Toggle menu" class="p-2.5 rounded-lg text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] hover:text-[#E8B84A]">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Menu Backdrop & Drawer -->
+  <div id="mobile-menu-backdrop" class="fixed inset-0 bg-[#171A20]/80 backdrop-blur-sm z-50 hidden opacity-0 transition-opacity duration-300"></div>
+  <aside id="mobile-menu-drawer" class="fixed top-0 bottom-0 right-0 rtl:right-auto rtl:left-0 w-72 max-w-[85vw] bg-[#171A20] border-l rtl:border-l-0 rtl:border-r border-[#353A43] z-50 p-6 flex flex-col justify-between transform translate-x-full rtl:-translate-x-full transition-transform duration-300 ease-in-out shadow-2xl">
+    <div>
+      <div class="flex items-center justify-between pb-6 border-b border-[#353A43]">
+        <span class="font-extrabold text-lg text-[#F5F1E8]">KARAS<span class="text-[#E8B84A]">.</span></span>
+        <button id="mobile-menu-close" type="button" aria-label="Close menu" class="p-2 text-[#A8ADB7] hover:text-[#F5F1E8] rounded-lg">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <nav class="flex flex-col gap-1.5 mt-6">
+        <a href="#home" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_home">Home</a>
+        <a href="#about" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_about">About</a>
+        <a href="#services" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_services">Services</a>
+        <a href="#skills" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_skills">Skills</a>
+        <a href="#projects" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_projects">Projects</a>
+        <a href="#events" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_events">Events & Community</a>
+        <a href="#github" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_github">GitHub</a>
+        <a href="#process" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_process">Process</a>
+        <a href="#contact" class="mobile-nav-link px-3 py-2 rounded-lg text-[#F5F1E8] hover:bg-[#1E222A] hover:text-[#E8B84A] transition-colors font-medium text-sm" data-i18n="nav_contact">Contact</a>
+        <a href="https://www.linkedin.com/in/karas-developer-website-83bb84452/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-[#252A32] border border-[#353A43] text-sm text-[#F5F1E8]">
+            <span class="flex items-center gap-2.5">
+              <i data-lucide="linkedin" class="w-4 h-4 text-[#E8B84A]"></i>
+              <span>LinkedIn</span>
+            </span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#A8ADB7]"></i>
+          </a>
+          <a href="https://www.facebook.com/karaas.ashraf/" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-3 rounded-xl bg-[#252A32] border border-[#353A43] text-sm text-[#F5F1E8]">
+            <span class="flex items-center gap-2.5">
+              <i data-lucide="facebook" class="w-4 h-4 text-[#E8B84A]"></i>
+              <span>Facebook</span>
+            </span>
+            <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#A8ADB7]"></i>
+          </a>
+          <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="mobile-nav-link flex items-center justify-between px-4 py-3 rounded-xl text-[#F5F1E8] hover:bg-[#252A32] border border-[#353A43] transition-colors">
+          <span class="flex items-center gap-3">
+            <i data-lucide="github" class="w-4 h-4 text-[#E8B84A]"></i>
+            <span class="font-mono text-sm">GitHub Profile (@karas-ashraf)</span>
+          </span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4 text-[#A8ADB7]"></i>
+        </a>
+      </nav>
+    </div>
+
+    <div class="pt-6 border-t border-[#353A43] flex flex-col gap-3">
+      <button type="button" class="open-resume-btn w-full py-2.5 rounded-lg text-center font-semibold text-sm bg-[#1E222A] text-[#E8B84A] border border-[#353A43] flex items-center justify-center gap-2">
+        <i data-lucide="file-text" class="w-4 h-4"></i>
+        <span data-i18n="nav_resume">View Resume (CV)</span>
+      </button>
+      <a href="#contact" class="mobile-nav-link w-full py-2.5 rounded-lg text-center font-bold text-sm bg-[#E8B84A] text-[#171A20] shadow-md">
+        <span data-i18n="nav_cta">Let's Talk</span>
+      </a>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-grow z-10 pt-20">
+
+    <!-- CINEMATIC FULL-WIDTH HERO SLIDER -->
+        <!-- MOBILE-FIRST CINEMATIC HERO SLIDER -->
+    <section id="home" class="relative min-h-auto py-8 sm:py-12 md:py-16 lg:min-h-[88vh] lg:py-20 flex items-center justify-center overflow-hidden hero-mesh">
+      
+      <!-- Slider Root Container -->
+      <div id="hero-slider" class="hero-slider-container w-full" tabindex="0" aria-label="Hero Showcase Slider">
+        
+        <!-- SLIDE 1: Building Complete Digital Experiences (DevFest Keynote) -->
+        <div class="hero-slide active w-full py-4 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            
+            <!-- Mobile: Image Theater First | Desktop: Col 2 (Cols 7-12) -->
+            <div class="lg:col-span-6 lg:order-2 w-full">
+              <div class="hero-media-theater w-full aspect-[16/10] sm:aspect-[16/9] md:aspect-[4/3] max-w-xl mx-auto">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804449/WhatsApp_Image_2026-11-23_at_8.29.53_AM_4.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-1.jpg'"
+                     alt="" 
+                     class="hero-media-ambient" 
+                     aria-hidden="true">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804449/WhatsApp_Image_2026-11-23_at_8.29.53_AM_4.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-1.jpg'"
+                     alt="Karas Ashraf Keynote Speaker at GDG DevFest 2024" 
+                     class="hero-slide-photo">
+                <div class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-20 px-3 py-1 rounded-full bg-[#171A20]/85 backdrop-blur-md border border-[#353A43] text-[11px] font-mono text-[#E8B84A] flex items-center gap-1.5 shadow-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A] animate-pulse"></span>
+                  <span>GDG DevFest Speaker Session</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Content Zone: Never Overlaps Faces -->
+            <div class="lg:col-span-6 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-start gap-4 sm:gap-5">
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30">
+                  <span class="w-2 h-2 rounded-full bg-[#E8B84A] animate-subtle-pulse"></span>
+                  <span data-i18n="hero_badge_available">Available for Full-Stack & Web Engineering</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#1E222A] text-[#F5F1E8] border border-[#353A43]">
+                  <i data-lucide="layers" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span data-i18n="slide_1_badge">Full-Stack Web Developer</span>
+                </span>
+              </div>
+
+              <h1 class="text-2xl sm:text-4xl md:text-5xl font-black text-[#F5F1E8] tracking-tight leading-[1.2]">
+                <span data-i18n="slide_1_title">Building Complete Digital Experiences</span>
+              </h1>
+
+              <p class="text-sm sm:text-base text-[#A8ADB7] leading-relaxed max-w-xl" data-i18n="slide_1_desc">
+                Designing and engineering complete web applications, modern platforms, and intuitive interfaces with high performance and stability.
+              </p>
+
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+                <a href="#projects" class="inline-flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl font-bold text-sm text-[#171A20] bg-[#E8B84A] hover:bg-[#d6a538] shadow-lg shadow-[#E8B84A]/25 transition-all hover:-translate-y-0.5">
+                  <span data-i18n="hero_cta_projects">Explore My Work</span>
+                  <i data-lucide="folder-kanban" class="w-4 h-4"></i>
+                </a>
+                <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A] hover:bg-[#252A32] transition-all hover:-translate-y-0.5">
+                  <i data-lucide="github" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span>GitHub Profile</span>
+                </a>
+                <button type="button" class="open-resume-btn inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#A8ADB7] hover:text-[#F5F1E8] bg-[#171A20]/80 border border-[#353A43] hover:border-[#E8B84A] transition-all cursor-pointer">
+                  <i data-lucide="file-text" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span data-i18n="hero_cta_resume">View Resume (CV)</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 2: Turning Ideas Into Powerful Web Platforms (Portrait Professional) -->
+        <div class="hero-slide w-full py-4 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            
+            <div class="lg:col-span-6 lg:order-2 w-full">
+              <div class="hero-media-theater w-full aspect-[16/10] sm:aspect-[16/9] md:aspect-[4/3] max-w-xl mx-auto">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804441/WhatsApp_Image_2026-11-27_at_8.03.39_PM.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-2.jpg'"
+                     alt="" 
+                     class="hero-media-ambient" 
+                     aria-hidden="true">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804441/WhatsApp_Image_2026-11-27_at_8.03.39_PM.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-2.jpg'"
+                     alt="Karas Ashraf Yaqoub Professional Portrait" 
+                     class="hero-slide-photo">
+                
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-start gap-4 sm:gap-5">
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30">
+                  <i data-lucide="zap" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span data-i18n="slide_2_badge">High-Performance Platforms</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#1E222A] text-[#F5F1E8] border border-[#353A43]">
+                  <i data-lucide="database" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span>Architecture & APIs</span>
+                </span>
+              </div>
+
+              <h2 class="text-2xl sm:text-4xl md:text-5xl font-black text-[#F5F1E8] tracking-tight leading-[1.2]">
+                <span data-i18n="slide_2_title">Turning Ideas Into Powerful Web Platforms</span>
+              </h2>
+
+              <p class="text-sm sm:text-base text-[#A8ADB7] leading-relaxed max-w-xl" data-i18n="slide_2_desc">
+                Architecting scalable web platforms, custom APIs, and backend systems engineered for sustainable business growth.
+              </p>
+
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+                <a href="#services" class="inline-flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl font-bold text-sm text-[#171A20] bg-[#E8B84A] hover:bg-[#d6a538] shadow-lg shadow-[#E8B84A]/25 transition-all hover:-translate-y-0.5">
+                  <span data-i18n="hero_cta_services">Explore Solutions</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+                </a>
+                <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A] hover:bg-[#252A32] transition-all hover:-translate-y-0.5">
+                  <i data-lucide="github" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span>GitHub Profile</span>
+                </a>
+                <a href="#contact" class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#A8ADB7] hover:text-[#F5F1E8] bg-[#171A20]/80 border border-[#353A43] hover:border-[#E8B84A] transition-all">
+                  <span data-i18n="hero_cta_contact">Let's Build</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 3: Websites, Dashboards & Management Systems (Code & Collaboration) -->
+        <div class="hero-slide w-full py-4 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            
+            <div class="lg:col-span-6 lg:order-2 w-full">
+              <div class="hero-media-theater w-full aspect-[16/10] sm:aspect-[16/9] md:aspect-[4/3] max-w-xl mx-auto">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804442/WhatsApp_Image_2026-11-27_at_8.17.02_PM_1.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-3.jpg'"
+                     alt="" 
+                     class="hero-media-ambient" 
+                     aria-hidden="true">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804442/WhatsApp_Image_2026-11-27_at_8.17.02_PM_1.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-3.jpg'"
+                     alt="Karas Ashraf Web Architecture Review" 
+                     class="hero-slide-photo">
+                <div class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-20 px-3 py-1 rounded-full bg-[#171A20]/85 backdrop-blur-md border border-[#353A43] text-[11px] font-mono text-[#E8B84A] flex items-center gap-1.5 shadow-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span>Architecture & Dashboard Design</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-start gap-4 sm:gap-5">
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30">
+                  <i data-lucide="layout-dashboard" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span data-i18n="slide_3_badge">Management & Dashboards</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#1E222A] text-[#F5F1E8] border border-[#353A43]">
+                  <i data-lucide="shield-check" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span>RBAC & Admin Portals</span>
+                </span>
+              </div>
+
+              <h2 class="text-2xl sm:text-4xl md:text-5xl font-black text-[#F5F1E8] tracking-tight leading-[1.2]">
+                <span data-i18n="slide_3_title">Websites, Dashboards & Management Systems</span>
+              </h2>
+
+              <p class="text-sm sm:text-base text-[#A8ADB7] leading-relaxed max-w-xl" data-i18n="slide_3_desc">
+                Tailored business portals, administrative dashboards, product management suites, and automated operational systems.
+              </p>
+
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+                <a href="#projects" class="inline-flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl font-bold text-sm text-[#171A20] bg-[#E8B84A] hover:bg-[#d6a538] shadow-lg shadow-[#E8B84A]/25 transition-all hover:-translate-y-0.5">
+                  <span data-i18n="hero_cta_projects">View Systems</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+                </a>
+                <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A] hover:bg-[#252A32] transition-all hover:-translate-y-0.5">
+                  <i data-lucide="github" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span>GitHub Profile</span>
+                </a>
+                <button type="button" class="open-resume-btn inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#A8ADB7] hover:text-[#F5F1E8] bg-[#171A20]/80 border border-[#353A43] hover:border-[#E8B84A] transition-all cursor-pointer">
+                  <i data-lucide="file-text" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span data-i18n="hero_cta_resume">View Resume (CV)</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 4: Engineering Digital Solutions That Matter (GDG Audience & Stage) -->
+        <div class="hero-slide w-full py-4 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            
+            <div class="lg:col-span-6 lg:order-2 w-full">
+              <div class="hero-media-theater w-full aspect-[16/10] sm:aspect-[16/9] md:aspect-[4/3] max-w-xl mx-auto">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804452/WhatsApp_Image_2026-11-23_at_8.29.53_AM_1.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-4.jpg'"
+                     alt="" 
+                     class="hero-media-ambient" 
+                     aria-hidden="true">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804452/WhatsApp_Image_2026-11-23_at_8.29.53_AM_1.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-4.jpg'"
+                     alt="Audience and Tech Community Session" 
+                     class="hero-slide-photo">
+                <div class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-20 px-3 py-1 rounded-full bg-[#171A20]/85 backdrop-blur-md border border-[#353A43] text-[11px] font-mono text-[#E8B84A] flex items-center gap-1.5 shadow-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span>Tech Community Participation</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-start gap-4 sm:gap-5">
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30">
+                  <i data-lucide="git-branch" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span data-i18n="slide_4_badge">Scalable Architecture</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#1E222A] text-[#F5F1E8] border border-[#353A43]">
+                  <i data-lucide="check-circle" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span>Commercial Impact</span>
+                </span>
+              </div>
+
+              <h2 class="text-2xl sm:text-4xl md:text-5xl font-black text-[#F5F1E8] tracking-tight leading-[1.2]">
+                <span data-i18n="slide_4_title">Engineering Digital Solutions That Matter</span>
+              </h2>
+
+              <p class="text-sm sm:text-base text-[#A8ADB7] leading-relaxed max-w-xl" data-i18n="slide_4_desc">
+                Delivering real-world commercial impact through clean code, normalized database schemas, and rock-solid architecture.
+              </p>
+
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+                <a href="#skills" class="inline-flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl font-bold text-sm text-[#171A20] bg-[#E8B84A] hover:bg-[#d6a538] shadow-lg shadow-[#E8B84A]/25 transition-all hover:-translate-y-0.5">
+                  <span data-i18n="hero_cta_skills">Technical Stack</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+                </a>
+                <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A] hover:bg-[#252A32] transition-all hover:-translate-y-0.5">
+                  <i data-lucide="github" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span>GitHub Profile</span>
+                </a>
+                <a href="#contact" class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#A8ADB7] hover:text-[#F5F1E8] bg-[#171A20]/80 border border-[#353A43] hover:border-[#E8B84A] transition-all">
+                  <span data-i18n="hero_cta_contact">Let's Build</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SLIDE 5: Create. Develop. Innovate. (The 4 Engineering Peers Together - Completely Visible!) -->
+        <div class="hero-slide w-full py-4 px-4 sm:px-6 lg:px-8">
+          <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            
+            <div class="lg:col-span-6 lg:order-2 w-full">
+              <div class="hero-media-theater w-full aspect-[16/10] sm:aspect-[16/9] md:aspect-[4/3] max-w-xl mx-auto">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804452/WhatsApp_Image_2026-11-23_at_8.29.53_AM_3.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-5.jpg'"
+                     alt="" 
+                     class="hero-media-ambient" 
+                     aria-hidden="true">
+                <!-- Uncropped complete photo displaying all colleagues without clipping -->
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795804452/WhatsApp_Image_2026-11-23_at_8.29.53_AM_3.jpg" 
+                     onerror="this.src='./uploads/hero/hero-slide-5.jpg'"
+                     alt="Karas Ashraf and Developer Peers at Technology Event" 
+                     class="hero-slide-photo">
+                <div class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-20 px-3 py-1 rounded-full bg-[#171A20]/85 backdrop-blur-md border border-[#353A43] text-[11px] font-mono text-[#E8B84A] flex items-center gap-1.5 shadow-md">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span>Engineering Team & Peer Network</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 lg:order-1 flex flex-col items-center lg:items-start text-center lg:text-start gap-4 sm:gap-5">
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30">
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span data-i18n="slide_5_badge">Creative Engineering</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-[#1E222A] text-[#F5F1E8] border border-[#353A43]">
+                  <i data-lucide="rocket" class="w-3.5 h-3.5 text-[#E8B84A]"></i>
+                  <span>End-to-End Delivery</span>
+                </span>
+              </div>
+
+              <h2 class="text-2xl sm:text-4xl md:text-5xl font-black text-[#F5F1E8] tracking-tight leading-[1.2]">
+                <span data-i18n="slide_5_title">Create. Develop. Innovate.</span>
+              </h2>
+
+              <p class="text-sm sm:text-base text-[#A8ADB7] leading-relaxed max-w-xl" data-i18n="slide_5_desc">
+                Transforming technical complexity into clean, user-centric web applications and scalable digital products.
+              </p>
+
+              <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 sm:gap-4 pt-2">
+                <a href="#contact" class="inline-flex items-center gap-2 px-5 sm:px-6 py-3 rounded-xl font-bold text-sm text-[#171A20] bg-[#E8B84A] hover:bg-[#d6a538] shadow-lg shadow-[#E8B84A]/25 transition-all hover:-translate-y-0.5">
+                  <span data-i18n="hero_cta_contact">Start Your Project</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+                </a>
+                <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#F5F1E8] bg-[#1E222A] border border-[#353A43] hover:border-[#E8B84A] hover:bg-[#252A32] transition-all hover:-translate-y-0.5">
+                  <i data-lucide="github" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span>GitHub Profile</span>
+                </a>
+                <button type="button" class="open-resume-btn inline-flex items-center gap-2 px-4 sm:px-5 py-3 rounded-xl font-semibold text-sm text-[#A8ADB7] hover:text-[#F5F1E8] bg-[#171A20]/80 border border-[#353A43] hover:border-[#E8B84A] transition-all cursor-pointer">
+                  <i data-lucide="file-text" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span data-i18n="hero_cta_resume">View Resume (CV)</span>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Slider Bottom Controls: Navigation Arrows & 5 Dots -->
+      <div class="absolute bottom-2 sm:bottom-4 left-0 right-0 z-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto flex items-center justify-between gap-4">
+          
+          <!-- Slide Navigation Dots (5 Dots) -->
+          <div class="flex items-center gap-2">
+            <button type="button" class="slider-dot active" aria-label="Go to Slide 1" data-slide-index="0"></button>
+            <button type="button" class="slider-dot" aria-label="Go to Slide 2" data-slide-index="1"></button>
+            <button type="button" class="slider-dot" aria-label="Go to Slide 3" data-slide-index="2"></button>
+            <button type="button" class="slider-dot" aria-label="Go to Slide 4" data-slide-index="3"></button>
+            <button type="button" class="slider-dot" aria-label="Go to Slide 5" data-slide-index="4"></button>
+          </div>
+
+          <!-- Arrow Controls -->
+          <div class="flex items-center gap-2">
+            <button id="hero-prev-btn" type="button" aria-label="Previous Slide" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#1E222A]/90 border border-[#353A43] hover:border-[#E8B84A] hover:text-[#E8B84A] text-[#F5F1E8] flex items-center justify-center transition-all cursor-pointer backdrop-blur-md shadow-md">
+              <i data-lucide="chevron-left" class="w-4 h-4 sm:w-5 sm:h-5 rtl:rotate-180"></i>
+            </button>
+            <button id="hero-next-btn" type="button" aria-label="Next Slide" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-[#1E222A]/90 border border-[#353A43] hover:border-[#E8B84A] hover:text-[#E8B84A] text-[#F5F1E8] flex items-center justify-center transition-all cursor-pointer backdrop-blur-md shadow-md">
+              <i data-lucide="chevron-right" class="w-4 h-4 sm:w-5 sm:h-5 rtl:rotate-180"></i>
+            </button>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CORE TECH TICKER BAR -->
+    <div class="w-full bg-[#1E222A] border-y border-[#353A43] py-3.5 px-4 sm:px-6 lg:px-8 z-20">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs text-[#A8ADB7]">
+        <span class="font-mono text-[#E8B84A] uppercase tracking-wider font-semibold text-[11px]">Specialized Tech:</span>
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <span class="px-2.5 py-1 rounded-md bg-[#252A32] border border-[#353A43] text-[#F5F1E8] font-medium">HTML & CSS</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#252A32] border border-[#353A43] text-[#F5F1E8] font-medium">JavaScript</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#252A32] border border-[#353A43] text-[#F5F1E8] font-medium">Tailwind CSS</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#252A32] border border-[#353A43] text-[#F5F1E8] font-medium">Alpine.js</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#252A32] border border-[#353A43] text-[#F5F1E8] font-medium">Livewire</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#252A32] border border-[#353A43] text-[#F5F1E8] font-medium">Next.js</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#E8B84A]/15 border border-[#E8B84A]/40 text-[#E8B84A] font-semibold">PHP & Laravel</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#E8B84A]/15 border border-[#E8B84A]/40 text-[#E8B84A] font-semibold">MySQL</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#B77B37]/15 border border-[#B77B37]/40 text-[#E8B84A] font-semibold">Node.js & Express</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#252A32] border border-[#353A43] text-[#A8ADB7]">NoSQL</span>
+          <span class="px-2.5 py-1 rounded-md bg-[#252A32] border border-[#353A43] text-[#A8ADB7]">Clean Code & SOLID</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] bg-[#1E222A]/40 relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Section Header -->
+        <div class="flex flex-col items-start gap-2 mb-12 reveal-on-scroll">
+          <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="about_badge">
+            About Karas
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight" data-i18n="about_title">
+            Transforming Ideas into Resilient, Full-Stack Digital Products
+          </h2>
+        </div>
+
+        <!-- Content Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Narrative & Real Workstation Photo -->
+          <div class="lg:col-span-7 space-y-6 text-[#A8ADB7] text-base leading-relaxed reveal-on-scroll">
+            
+            <!-- Real Work Photo Card -->
+            <div class="glass-panel rounded-2xl p-4 sm:p-5 border border-[#353A43] flex flex-col sm:flex-row items-center gap-5">
+              <div class="w-full sm:w-48 h-44 rounded-xl overflow-hidden shrink-0 border border-[#353A43] shadow-lg group gallery-image-trigger cursor-pointer" data-img-src="./assets/images/profile/karas-workstation-coding.jpg" data-caption="Karas Ashraf at development workstation">
+                <img src="./assets/images/profile/karas-workstation-coding.jpg" alt="Karas Ashraf at development workstation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+              </div>
+              <div class="space-y-2 text-xs sm:text-sm">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30 font-mono text-xs">
+                  <i data-lucide="terminal" class="w-3.5 h-3.5"></i>
+                  Hands-On Engineering
+                </span>
+                <p class="text-[#F5F1E8] font-medium">Real-World Full-Stack Delivery</p>
+                <p class="text-[#A8ADB7] text-xs leading-relaxed">
+                  Active in commercial software delivery: creating modern responsive UIs, building robust Laravel and Node.js backend logic, normalizing relational schemas, and ensuring scalable system stability.
+                </p>
+              </div>
+            </div>
+
+            <p data-i18n="about_p1">
+              I'm Karas Ashraf Yaqoub, a Full-Stack Web Developer specializing in building complete web applications, modern websites, administrative dashboards, and integrated management systems.
+            </p>
+            <p data-i18n="about_p2">
+              I transform ideas into real-world digital products, covering the entire development process — from user interfaces and user experience to backend architecture, database design, and complete application development.
+            </p>
+            <p data-i18n="about_p3">
+              I develop complete digital products: business websites, custom web applications, administrative dashboards, management systems, product management platforms, sales and business management systems, service-based platforms, database-driven applications, and seamless frontend and backend integrations.
+            </p>
+
+            <!-- 4 Pillars -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="p-4 rounded-xl glass-panel">
+                <div class="w-8 h-8 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-2.5">
+                  <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+                </div>
+                <h4 class="font-bold text-[#F5F1E8] text-sm" data-i18n="about_hl_1_title">Complete Web Applications</h4>
+                <p class="text-xs text-[#A8ADB7] mt-1" data-i18n="about_hl_1_desc">End-to-end web apps, admin dashboards, and custom business management platforms built for reliability.</p>
+              </div>
+
+              <div class="p-4 rounded-xl glass-panel">
+                <div class="w-8 h-8 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-2.5">
+                  <i data-lucide="layers" class="w-4 h-4"></i>
+                </div>
+                <h4 class="font-bold text-[#F5F1E8] text-sm" data-i18n="about_hl_2_title">Frontend & Reactive UIs</h4>
+                <p class="text-xs text-[#A8ADB7] mt-1" data-i18n="about_hl_2_desc">Responsive, accessible interfaces using modern JavaScript, Tailwind CSS, Alpine.js, Livewire, and Next.js.</p>
+              </div>
+
+              <div class="p-4 rounded-xl glass-panel">
+                <div class="w-8 h-8 rounded-lg bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-2.5">
+                  <i data-lucide="server" class="w-4 h-4"></i>
+                </div>
+                <h4 class="font-bold text-[#F5F1E8] text-sm" data-i18n="about_hl_3_title">Robust Backend & APIs</h4>
+                <p class="text-xs text-[#A8ADB7] mt-1" data-i18n="about_hl_3_desc">Secure backend services in Laravel (PHP) and Node.js/Express with clean REST APIs and SOLID principles.</p>
+              </div>
+
+              <div class="p-4 rounded-xl glass-panel">
+                <div class="w-8 h-8 rounded-lg bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-2.5">
+                  <i data-lucide="database" class="w-4 h-4"></i>
+                </div>
+                <h4 class="font-bold text-[#F5F1E8] text-sm" data-i18n="about_hl_4_title">Relational & NoSQL Databases</h4>
+                <p class="text-xs text-[#A8ADB7] mt-1" data-i18n="about_hl_4_desc">Efficient data schemas, relational modeling in MySQL, indexing, query optimization, and NoSQL solutions.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Professional Trajectory Timeline -->
+          <div class="lg:col-span-5 glass-panel rounded-2xl p-6 sm:p-8 reveal-on-scroll delay-100">
+            <h3 class="font-bold text-lg text-[#F5F1E8] mb-6 flex items-center gap-2" data-i18n="about_exp_title">
+              <i data-lucide="milestone" class="w-5 h-5 text-[#E8B84A]"></i>
+              Professional Trajectory
+            </h3>
+
+            <div class="relative border-l-2 border-[#353A43] ml-3 rtl:mr-3 rtl:ml-0 space-y-8">
+              
+              <!-- Milestone 1 -->
+              <div class="relative pl-6 rtl:pr-6 rtl:pl-0">
+                <span class="absolute -left-[9px] rtl:-right-[9px] rtl:left-auto top-1 w-4 h-4 rounded-full bg-[#E8B84A] ring-4 ring-[#171A20]"></span>
+                <span class="text-xs font-mono text-[#E8B84A] uppercase tracking-wider block">Current / Active</span>
+                <h4 class="text-base font-bold text-[#F5F1E8] mt-0.5" data-i18n="about_exp_1_role">Full-Stack Web Developer</h4>
+                <span class="text-xs text-[#A8ADB7] font-medium" data-i18n="about_exp_1_company">Enterprise & Business Platforms</span>
+                <p class="text-xs text-[#A8ADB7] mt-2 leading-relaxed" data-i18n="about_exp_1_desc">
+                  Engineering complete business websites, administrative portals, and management systems. Leading end-to-end delivery from UI/UX design and responsive frontends to backend logic and database architecture.
+                </p>
+              </div>
+
+              <!-- Milestone 2 -->
+              <div class="relative pl-6 rtl:pr-6 rtl:pl-0">
+                <span class="absolute -left-[9px] rtl:-right-[9px] rtl:left-auto top-1 w-4 h-4 rounded-full bg-[#B77B37] ring-4 ring-[#171A20]"></span>
+                <span class="text-xs font-mono text-[#E8B84A] uppercase tracking-wider block">Core Backend & Systems</span>
+                <h4 class="text-base font-bold text-[#F5F1E8] mt-0.5" data-i18n="about_exp_2_role">Backend & Web Systems Engineering</h4>
+                <span class="text-xs text-[#A8ADB7] font-medium" data-i18n="about_exp_2_company">Scalable Solutions</span>
+                <p class="text-xs text-[#A8ADB7] mt-2 leading-relaxed" data-i18n="about_exp_2_desc">
+                  Implemented robust Laravel and Node.js backend architectures, RESTful API integrations, Eloquent relationships, and optimized MySQL data layers.
+                </p>
+              </div>
+
+              <!-- Milestone 3 -->
+              <div class="relative pl-6 rtl:pr-6 rtl:pl-0">
+                <span class="absolute -left-[9px] rtl:-right-[9px] rtl:left-auto top-1 w-4 h-4 rounded-full bg-[#353A43] ring-4 ring-[#171A20]"></span>
+                <span class="text-xs font-mono text-[#A8ADB7] uppercase tracking-wider block">Frontend Foundation</span>
+                <h4 class="text-base font-bold text-[#F5F1E8] mt-0.5" data-i18n="about_exp_3_role">Frontend & Performance Engineering</h4>
+                <span class="text-xs text-[#A8ADB7] font-medium" data-i18n="about_exp_3_company">Modern Web Solutions</span>
+                <p class="text-xs text-[#A8ADB7] mt-2 leading-relaxed" data-i18n="about_exp_3_desc">
+                  Crafted accessible, mobile-first responsive web interfaces using Tailwind CSS, Livewire, and modern JavaScript, ensuring rapid loading and technical SEO compliance.
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+          <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="services_badge">
+            Services & Capabilities
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight mt-3" data-i18n="services_title">
+            Comprehensive Full-Stack Web Development Solutions
+          </h2>
+          <p class="text-[#A8ADB7] text-sm sm:text-base mt-3 leading-relaxed" data-i18n="services_subtitle">
+            From modern user interfaces to robust backend architectures, relational databases, and search engine visibility, I build end-to-end digital solutions designed for stability and growth.
+          </p>
+        </div>
+
+        <!-- 8 Services Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Service 1: Complete Web Apps -->
+          <div class="glass-panel glass-card-glow rounded-2xl p-6 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300 reveal-on-scroll">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-4 border border-[#E8B84A]/30">
+                <i data-lucide="layout" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-bold text-lg text-[#F5F1E8] mb-2" data-i18n="service_1_title">Complete Web Applications & Websites</h3>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4" data-i18n="service_1_desc">
+                Full-cycle web development for businesses and organizations, delivering responsive, fast, and secure web applications.
+              </p>
+            </div>
+            <ul class="space-y-2 pt-4 border-t border-[#353A43] text-xs text-[#F5F1E8]">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_1_b1">End-to-end architecture UI to backend</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_1_b2">Mobile-first responsive design</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_1_b3">Clean, maintainable code standards</span></li>
+            </ul>
+          </div>
+
+          <!-- Service 2: Dashboards & Management -->
+          <div class="glass-panel glass-card-glow rounded-2xl p-6 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300 reveal-on-scroll delay-100">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-4 border border-[#B77B37]/30">
+                <i data-lucide="layout-dashboard" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-bold text-lg text-[#F5F1E8] mb-2" data-i18n="service_2_title">Admin Dashboards & Management Systems</h3>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4" data-i18n="service_2_desc">
+                Tailored control portals, product management suites, employee portals, and business workflow platforms.
+              </p>
+            </div>
+            <ul class="space-y-2 pt-4 border-t border-[#353A43] text-xs text-[#F5F1E8]">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_2_b1">Multi-role permissions (RBAC)</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_2_b2">Real-time operation monitoring</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_2_b3">Streamlined audit workflows</span></li>
+            </ul>
+          </div>
+
+          <!-- Service 3: PHP & Laravel -->
+          <div class="glass-panel glass-card-glow rounded-2xl p-6 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300 reveal-on-scroll delay-200">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-4 border border-[#E8B84A]/30">
+                <i data-lucide="server" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-bold text-lg text-[#F5F1E8] mb-2" data-i18n="service_3_title">PHP & Laravel Ecosystem Development</h3>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4" data-i18n="service_3_desc">
+                High-performance backends and web systems built with PHP, Laravel, and MySQL following clean MVC and service layer design.
+              </p>
+            </div>
+            <ul class="space-y-2 pt-4 border-t border-[#353A43] text-xs text-[#F5F1E8]">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_3_b1">Clean MVC and SOLID principles</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_3_b2">Secure authentication & defenses</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_3_b3">Scalable backend architecture</span></li>
+            </ul>
+          </div>
+
+          <!-- Service 4: Node.js & Express -->
+          <div class="glass-panel glass-card-glow rounded-2xl p-6 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300 reveal-on-scroll delay-300">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-4 border border-[#B77B37]/30">
+                <i data-lucide="cpu" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-bold text-lg text-[#F5F1E8] mb-2" data-i18n="service_4_title">Node.js & Express.js Backend Services</h3>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4" data-i18n="service_4_desc">
+                Lightweight, event-driven backend services and API backends using Node.js, Express.js, and modern NoSQL technologies.
+              </p>
+            </div>
+            <ul class="space-y-2 pt-4 border-t border-[#353A43] text-xs text-[#F5F1E8]">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_4_b1">Fast asynchronous API endpoints</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_4_b2">Modular routing & middleware</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_4_b3">NoSQL & database integrations</span></li>
+            </ul>
+          </div>
+
+          <!-- Service 5: Modern Reactive Frontends -->
+          <div class="glass-panel glass-card-glow rounded-2xl p-6 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300 reveal-on-scroll">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-4 border border-[#E8B84A]/30">
+                <i data-lucide="layers" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-bold text-lg text-[#F5F1E8] mb-2" data-i18n="service_5_title">Modern Reactive Frontends (Tailwind, Livewire, Next.js)</h3>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4" data-i18n="service_5_desc">
+                Interactive, fluid user interfaces built with HTML, CSS, JavaScript, Tailwind CSS, Alpine.js, Livewire, and Next.js.
+              </p>
+            </div>
+            <ul class="space-y-2 pt-4 border-t border-[#353A43] text-xs text-[#F5F1E8]">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_5_b1">Instant UI reactivity & state</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_5_b2">Minimal load times & clean styling</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_5_b3">Intuitive UX & visual hierarchy</span></li>
+            </ul>
+          </div>
+
+          <!-- Service 6: RESTful APIs -->
+          <div class="glass-panel glass-card-glow rounded-2xl p-6 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300 reveal-on-scroll delay-100">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-4 border border-[#B77B37]/30">
+                <i data-lucide="plug-zap" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-bold text-lg text-[#F5F1E8] mb-2" data-i18n="service_6_title">RESTful API Engineering & Third-Party Integrations</h3>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4" data-i18n="service_6_desc">
+                Standardized RESTful JSON endpoints and secure connectors for payment gateways, notifications, CRM, and logistics.
+              </p>
+            </div>
+            <ul class="space-y-2 pt-4 border-t border-[#353A43] text-xs text-[#F5F1E8]">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_6_b1">Standardized JSON endpoints</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_6_b2">Payment & service connectors</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_6_b3">Comprehensive security & tokens</span></li>
+            </ul>
+          </div>
+
+          <!-- Service 7: Database Design -->
+          <div class="glass-panel glass-card-glow rounded-2xl p-6 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300 reveal-on-scroll delay-200">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-4 border border-[#E8B84A]/30">
+                <i data-lucide="database" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-bold text-lg text-[#F5F1E8] mb-2" data-i18n="service_7_title">Database Design & Optimization (MySQL & NoSQL)</h3>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4" data-i18n="service_7_desc">
+                Carefully modeled relational and NoSQL databases, schema normalization, indexing, and query optimization for high stability.
+              </p>
+            </div>
+            <ul class="space-y-2 pt-4 border-t border-[#353A43] text-xs text-[#F5F1E8]">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_7_b1">Relational schema design (3NF)</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_7_b2">Query tuning & indexing audits</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_7_b3">Data integrity & transactions</span></li>
+            </ul>
+          </div>
+
+          <!-- Service 8: SEO & Performance -->
+          <div class="glass-panel glass-card-glow rounded-2xl p-6 flex flex-col justify-between hover:-translate-y-1 transition-all duration-300 reveal-on-scroll delay-300">
+            <div>
+              <div class="w-12 h-12 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-4 border border-[#B77B37]/30">
+                <i data-lucide="gauge" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-bold text-lg text-[#F5F1E8] mb-2" data-i18n="service_8_title">Technical SEO & Web Performance</h3>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4" data-i18n="service_8_desc">
+                Websites engineered from the ground up for search engine discovery, Schema.org structured data, and top Core Web Vitals.
+              </p>
+            </div>
+            <ul class="space-y-2 pt-4 border-t border-[#353A43] text-xs text-[#F5F1E8]">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_8_b1">Schema.org JSON-LD structured data</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_8_b2">Fast crawl budget & Google indexing</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-[#E8B84A] shrink-0"></i><span data-i18n="service_8_b3">Semantic HTML & asset optimization</span></li>
+            </ul>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS SECTION (4 Specific Categories) -->
+    <section id="skills" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] bg-[#1E222A]/40 relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+          <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="skills_badge">
+            Technology Stack
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight mt-3" data-i18n="skills_title">
+            Organized Full-Stack Technology Stack
+          </h2>
+          <p class="text-[#A8ADB7] text-sm sm:text-base mt-3 leading-relaxed" data-i18n="skills_subtitle">
+            Specialized tools and software engineering foundations applied to build complete digital products and reliable systems.
+          </p>
+        </div>
+
+        <!-- 4 Specified Categories Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Category 1: Frontend -->
+          <div class="glass-panel rounded-2xl p-6 reveal-on-scroll">
+            <div class="flex items-center gap-3 mb-5 pb-3 border-b border-[#353A43]">
+              <div class="w-9 h-9 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center">
+                <i data-lucide="layout" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-[#F5F1E8] text-base" data-i18n="skills_cat_frontend">Frontend Technologies</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">HTML</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">CSS</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">JavaScript</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A] font-semibold">Tailwind CSS</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">Alpine.js</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A] font-semibold">Livewire</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#B77B37]/20 border border-[#B77B37]/30 text-[#E8B84A] font-semibold">Next.js</span>
+            </div>
+          </div>
+
+          <!-- Category 2: PHP Ecosystem -->
+          <div class="glass-panel rounded-2xl p-6 reveal-on-scroll delay-100">
+            <div class="flex items-center gap-3 mb-5 pb-3 border-b border-[#353A43]">
+              <div class="w-9 h-9 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center">
+                <i data-lucide="server" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-[#F5F1E8] text-base" data-i18n="skills_cat_php">PHP Ecosystem</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A] font-semibold">PHP</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A] font-semibold">Laravel</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A] font-semibold">MySQL</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Eloquent ORM</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Composer</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Blade Engine</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Node.js Ecosystem -->
+          <div class="glass-panel rounded-2xl p-6 reveal-on-scroll delay-200">
+            <div class="flex items-center gap-3 mb-5 pb-3 border-b border-[#353A43]">
+              <div class="w-9 h-9 rounded-lg bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center">
+                <i data-lucide="cpu" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-[#F5F1E8] text-base" data-i18n="skills_cat_node">Node.js Ecosystem</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#B77B37]/20 border border-[#B77B37]/30 text-[#E8B84A] font-semibold">Node.js</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#B77B37]/20 border border-[#B77B37]/30 text-[#E8B84A] font-semibold">Express.js</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">NoSQL technologies</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">NPM Ecosystem</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Async API Engines</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Software Engineering -->
+          <div class="glass-panel rounded-2xl p-6 reveal-on-scroll delay-300">
+            <div class="flex items-center gap-3 mb-5 pb-3 border-b border-[#353A43]">
+              <div class="w-9 h-9 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center">
+                <i data-lucide="code" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-bold text-[#F5F1E8] text-base" data-i18n="skills_cat_se">Software Engineering</h3>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">OOP</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A] font-semibold">REST APIs</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">SOLID Principles</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">Design Patterns</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A] font-semibold">Database Design</span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-mono bg-[#1E222A] border border-[#353A43] text-[#F5F1E8]">Clean Code</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SELECTED PROJECTS SECTION -->
+        <!-- UPGRADED PROJECTS & DIGITAL PRODUCTS SECTION (ALL CARDS WITH BESPOKE VISUALS) -->
+    <section id="projects" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+          <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="projects_badge">
+            Featured Systems & Applications
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight mt-3" data-i18n="projects_title">
+            Enterprise Platforms, Custom Dashboards & Web Systems
+          </h2>
+          <p class="text-[#A8ADB7] text-sm sm:text-base mt-3 leading-relaxed" data-i18n="projects_subtitle">
+            Engineered with robust business logic, normalized relational databases, high-security RBAC, and clean user-centric interfaces.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2 mb-12 reveal-on-scroll">
+          <button type="button" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#E8B84A] text-[#171A20] border border-[#E8B84A] transition-all shadow-md cursor-pointer" data-filter="all" data-i18n="filter_all">
+            All Projects
+          </button>
+          <button type="button" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-[#1E222A] text-[#A8ADB7] border border-[#353A43] hover:border-[#E8B84A] hover:text-[#F5F1E8] transition-all cursor-pointer" data-filter="business" data-i18n="filter_business">
+            Business Platforms
+          </button>
+          <button type="button" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-[#1E222A] text-[#A8ADB7] border border-[#353A43] hover:border-[#E8B84A] hover:text-[#F5F1E8] transition-all cursor-pointer" data-filter="app" data-i18n="filter_apps">
+            Web Applications
+          </button>
+          <button type="button" class="project-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-[#1E222A] text-[#A8ADB7] border border-[#353A43] hover:border-[#E8B84A] hover:text-[#F5F1E8] transition-all cursor-pointer" data-filter="ecommerce" data-i18n="filter_ecommerce">
+            E-Commerce
+          </button>
+        </div>
+
+        <!-- Projects Grid (6 Bespoke Projects with 16:9 Mockup Covers) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="projects-grid">
+
+          <!-- FEATURED PROJECT 0: Resurrection Journey (Live Deployed Web Application) -->
+          <article class="project-card glass-panel rounded-2xl overflow-hidden border border-[#E8B84A]/40 flex flex-col justify-between reveal-on-scroll relative group shadow-xl shadow-[#E8B84A]/5" data-project-category="web-apps">
+            <div>
+              <div class="relative aspect-video bg-[#171A20] overflow-hidden border-b border-[#353A43]">
+                <img src="./assets/images/projects/resurrection-journey-mockup.jpg" 
+                     alt="Resurrection Journey Web Platform" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-10 px-2.5 py-1 rounded-md bg-[#171A20]/90 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#E8B84A]/40 shadow-md flex items-center gap-1.5">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  <span data-i18n="project_resurrection_badge">Web App &bull; Live Deployed</span>
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-10 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[10px] font-mono text-[#F5F1E8] border border-[#353A43]">
+                  Cloudflare Pages
+                </span>
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-mono text-[#E8B84A] font-semibold block mb-1">Interactive Web App &bull; EdTech</span>
+                <h3 class="text-lg sm:text-xl font-bold text-[#F5F1E8] mb-2 group-hover:text-[#E8B84A] transition-colors" data-i18n="project_resurrection_title">
+                  Resurrection Journey — Educational Platform
+                </h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-4" data-i18n="project_resurrection_desc">
+                  A digital educational experience designed to help children explore stories, activities, and meaningful learning experiences in an engaging environment.
+                </p>
+                <div class="flex flex-wrap gap-1.5 mb-4">
+                  <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#252A32] text-[#E8B84A] border border-[#353A43]">HTML5</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#252A32] text-[#A8ADB7] border border-[#353A43]">CSS3</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#252A32] text-[#A8ADB7] border border-[#353A43]">JavaScript</span>
+                  <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#252A32] text-[#A8ADB7] border border-[#353A43]">Cloudflare Edge</span>
+                </div>
+              </div>
+            </div>
+            <div class="p-6 pt-0 flex items-center gap-2.5">
+              <a href="https://resurrection-journey.pages.dev/#welcome" 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-[#E8B84A] to-[#B77B37] text-[#171A20] text-xs font-bold shadow-md hover:brightness-110 active:scale-95 transition-all">
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                <span data-i18n="project_resurrection_live">Visit Live Website</span>
+              </a>
+              <button type="button" 
+                      class="project-details-btn p-2.5 rounded-xl bg-[#252A32] text-[#F5F1E8] hover:text-[#E8B84A] border border-[#353A43] transition-colors cursor-pointer" 
+                      data-project="resurrection" 
+                      title="View System Architecture">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </article>
+
+          
+          <!-- PROJECT 1: Sultan Fabrics — Textile Website -->
+          <article class="project-card glass-panel rounded-2xl overflow-hidden flex flex-col justify-between border border-[#353A43] reveal-on-scroll" data-category="ecommerce business">
+            <div>
+              <div class="relative aspect-[16/9] bg-[#171A20] border-b border-[#353A43] overflow-hidden group">
+                <img src="./assets/images/projects/sultan-fabrics-real-hero.png" alt="Sultan Fabrics - Textile Web Showcase" class="project-mockup-img w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#171A20] via-transparent to-transparent opacity-60"></div>
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-10 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span data-i18n="project_conceptual_badge">Conceptual System Architecture</span>
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-10 px-2 py-0.5 rounded text-[10px] font-mono bg-[#1E222A]/90 text-[#A8ADB7] border border-[#353A43]">
+                  Commercial Showcase
+                </span>
+              </div>
+
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-mono font-medium text-[#E8B84A] uppercase tracking-wider" data-i18n="p2_cat">Commercial Platform / Textile Showcase</span>
+                  <span class="text-[11px] font-mono text-[#A8ADB7]">B2B & B2C</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#F5F1E8] mb-3" data-i18n="p2_title">Sultan Fabrics — Textile & Fabric Web Showcase</h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-5" data-i18n="p2_desc">
+                  A high-performance digital catalog and wholesale inquiry platform for textile merchants, featuring fabric specifications, instant filtration, and bulk supply order funnels.
+                </p>
+
+                <ul class="space-y-2 text-xs text-[#A8ADB7] mb-6">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p2_h1">Interactive catalog filtering by fabric composition and weave</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p2_h2">Wholesale inquiry pipeline and automated quotation requests</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p2_h3">Optimized image delivery for high-resolution textile textures</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-[#353A43] flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">PHP 8</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A]">Laravel</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">MySQL</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Tailwind</span>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84A] hover:text-[#F5F1E8] transition-colors cursor-pointer" data-project-id="textile">
+                <span data-i18n="projects_btn_details">View System Architecture</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 rtl:rotate-90"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: Center Maria — Education & Institution Management System -->
+          <article class="project-card glass-panel rounded-2xl overflow-hidden flex flex-col justify-between border border-[#353A43] reveal-on-scroll delay-100" data-category="business app">
+            <div>
+              <div class="relative aspect-[16/9] bg-[#171A20] border-b border-[#353A43] overflow-hidden group">
+                <img src="./assets/images/projects/maria-center-enrollments.png" alt="Center Maria - Education & Institution Management System" class="project-mockup-img w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#171A20] via-transparent to-transparent opacity-60"></div>
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-10 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span data-i18n="project_conceptual_badge">Conceptual System Architecture</span>
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-10 px-2 py-0.5 rounded text-[10px] font-mono bg-[#1E222A]/90 text-[#A8ADB7] border border-[#353A43]">
+                  Enterprise SaaS
+                </span>
+              </div>
+
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-mono font-medium text-[#E8B84A] uppercase tracking-wider" data-i18n="p1_cat">Business Platform / Admin Portal</span>
+                  <span class="text-[11px] font-mono text-[#A8ADB7]">Enterprise</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#F5F1E8] mb-3" data-i18n="p1_title">Center Maria — Education & Institution Management System</h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-5" data-i18n="p1_desc">
+                  A centralized institutional platform engineered for managing teachers, automated salary calculations, student course subscriptions, order processing, and administrative operations through dedicated role-based dashboards.
+                </p>
+
+                <ul class="space-y-2 text-xs text-[#A8ADB7] mb-6">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p1_h1">Multi-role authentication for Admins, Teachers, and Students</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p1_h2">Automated salary & commission computation engine</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p1_h3">Subscription lifecycle, order tracking, and receipt audits</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-[#353A43] flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">PHP 8</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A]">Laravel</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">MySQL</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Livewire</span>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84A] hover:text-[#F5F1E8] transition-colors cursor-pointer" data-project-id="education">
+                <span data-i18n="projects_btn_details">View System Architecture</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 rtl:rotate-90"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: Jalabiyas Project -->
+          <article class="project-card glass-panel rounded-2xl overflow-hidden flex flex-col justify-between border border-[#353A43] reveal-on-scroll delay-200" data-category="ecommerce business">
+            <div>
+              <div class="relative aspect-[16/9] bg-[#171A20] border-b border-[#353A43] overflow-hidden group">
+                <img src="./assets/images/projects/jalabiyas-showcase-mockup.jpg" alt="Jalabiyas Commercial Showcase & Platform" class="project-mockup-img w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#171A20] via-transparent to-transparent opacity-60"></div>
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-10 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span data-i18n="project_conceptual_badge">Conceptual System Architecture</span>
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-10 px-2 py-0.5 rounded text-[10px] font-mono bg-[#1E222A]/90 text-[#A8ADB7] border border-[#353A43]">
+                  Apparel Commerce
+                </span>
+              </div>
+
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-mono font-medium text-[#E8B84A] uppercase tracking-wider" data-i18n="p_jalabiyas_cat">Commercial Platform / E-Commerce</span>
+                  <span class="text-[11px] font-mono text-[#A8ADB7]">Arabic Fashion</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#F5F1E8] mb-3" data-i18n="p_jalabiyas_title">Jalabiyas Commercial Showcase & Platform</h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-5" data-i18n="p_jalabiyas_desc">
+                  A specialized commercial catalog and ordering platform for traditional garments and jalabiyas, designed with instant filtering, product variant showcases, and wholesale inquiries.
+                </p>
+
+                <ul class="space-y-2 text-xs text-[#A8ADB7] mb-6">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_jalabiyas_h1">Product catalog filtering by fabric, size, and style</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_jalabiyas_h2">Measurement intake and customized inquiry flow</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_jalabiyas_h3">Mobile-first responsive purchasing and inquiry funnel</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-[#353A43] flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">PHP</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A]">Laravel</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Tailwind CSS</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">MySQL</span>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84A] hover:text-[#F5F1E8] transition-colors cursor-pointer" data-project-id="jalabiyas">
+                <span data-i18n="projects_btn_details">View System Architecture</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 rtl:rotate-90"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 4: Advertising & Digital Marketing Website -->
+          <article class="project-card glass-panel rounded-2xl overflow-hidden flex flex-col justify-between border border-[#353A43] reveal-on-scroll" data-category="business app">
+            <div>
+              <div class="relative aspect-[16/9] bg-[#171A20] border-b border-[#353A43] overflow-hidden group">
+                <img src="./assets/images/projects/creative-marketing-mockup.jpg" alt="Advertising & Digital Marketing Platform" class="project-mockup-img w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#171A20] via-transparent to-transparent opacity-60"></div>
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-10 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span data-i18n="project_conceptual_badge">Conceptual System Architecture</span>
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-10 px-2 py-0.5 rounded text-[10px] font-mono bg-[#1E222A]/90 text-[#A8ADB7] border border-[#353A43]">
+                  Agency & Analytics
+                </span>
+              </div>
+
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-mono font-medium text-[#E8B84A] uppercase tracking-wider" data-i18n="p3_cat">Creative Agency / Analytics Portal</span>
+                  <span class="text-[11px] font-mono text-[#A8ADB7]">Agency</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#F5F1E8] mb-3" data-i18n="p3_title">Advertising & Digital Marketing Website</h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-5" data-i18n="p3_desc">
+                  A high-converting agency platform integrating interactive service calculators, campaign performance dashboards, client intake funnels, and CRM automated triggers.
+                </p>
+
+                <ul class="space-y-2 text-xs text-[#A8ADB7] mb-6">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p3_h1">Interactive service calculator and instant quote generator</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p3_h2">Performance analytics dashboard with ROAS visualizer</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p3_h3">Lead funnel routing with automated email dispatch</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-[#353A43] flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">JavaScript</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A]">Laravel</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">MySQL</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">REST API</span>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84A] hover:text-[#F5F1E8] transition-colors cursor-pointer" data-project-id="marketing">
+                <span data-i18n="projects_btn_details">View System Architecture</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 rtl:rotate-90"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 5: Service Exchange Marketplace -->
+          <article class="project-card glass-panel rounded-2xl overflow-hidden flex flex-col justify-between border border-[#353A43] reveal-on-scroll delay-100" data-category="app business">
+            <div>
+              <div class="relative aspect-[16/9] bg-[#171A20] border-b border-[#353A43] overflow-hidden group">
+                <img src="./assets/images/projects/digital-exchange-mockup.jpg" alt="Digital Service Exchange Marketplace" class="project-mockup-img w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#171A20] via-transparent to-transparent opacity-60"></div>
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-10 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span data-i18n="project_conceptual_badge">Conceptual System Architecture</span>
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-10 px-2 py-0.5 rounded text-[10px] font-mono bg-[#1E222A]/90 text-[#A8ADB7] border border-[#353A43]">
+                  Marketplace Platform
+                </span>
+              </div>
+
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-mono font-medium text-[#E8B84A] uppercase tracking-wider" data-i18n="p4_cat">Multi-Vendor Marketplace / Portal</span>
+                  <span class="text-[11px] font-mono text-[#A8ADB7]">Marketplace</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#F5F1E8] mb-3" data-i18n="p4_title">Digital Service Exchange Marketplace</h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-5" data-i18n="p4_desc">
+                  A multi-tenant service exchange marketplace enabling clients to search verified providers, order customized micro-services, chat directly, and conduct escrow-based milestones.
+                </p>
+
+                <ul class="space-y-2 text-xs text-[#A8ADB7] mb-6">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p4_h1">Multi-vendor user management and verified profile registries</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p4_h2">Service order lifecycle with milestone verification</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p4_h3">Rating, review moderation, and commission settlement</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-[#353A43] flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">PHP 8</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A]">Laravel</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">MySQL</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Alpine.js</span>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84A] hover:text-[#F5F1E8] transition-colors cursor-pointer" data-project-id="marketplace">
+                <span data-i18n="projects_btn_details">View System Architecture</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 rtl:rotate-90"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 6: Modern E-Commerce Web Application -->
+          <article class="project-card glass-panel rounded-2xl overflow-hidden flex flex-col justify-between border border-[#353A43] reveal-on-scroll delay-200" data-category="ecommerce app">
+            <div>
+              <div class="relative aspect-[16/9] bg-[#171A20] border-b border-[#353A43] overflow-hidden group">
+                <img src="./assets/images/projects/premium-ecommerce-mockup.jpg" alt="Modern E-Commerce Web Application" class="project-mockup-img w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#171A20] via-transparent to-transparent opacity-60"></div>
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-10 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md flex items-center gap-1.5">
+                  <span class="w-1.5 h-1.5 rounded-full bg-[#E8B84A]"></span>
+                  <span data-i18n="project_conceptual_badge">Conceptual System Architecture</span>
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-10 px-2 py-0.5 rounded text-[10px] font-mono bg-[#1E222A]/90 text-[#A8ADB7] border border-[#353A43]">
+                  Modern Commerce
+                </span>
+              </div>
+
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-mono font-medium text-[#E8B84A] uppercase tracking-wider" data-i18n="p5_cat">E-Commerce Application / Web Store</span>
+                  <span class="text-[11px] font-mono text-[#A8ADB7]">Storefront</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#F5F1E8] mb-3" data-i18n="p5_title">Modern E-Commerce Web Application</h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-5" data-i18n="p5_desc">
+                  An end-to-end commerce system featuring live inventory synchronization, multi-step checkout with coupon validation, automated shipment tracking, and customer ticket portal.
+                </p>
+
+                <ul class="space-y-2 text-xs text-[#A8ADB7] mb-6">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p5_h1">Atomic inventory reservation preventing double checkout</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p5_h2">Automated order routing, invoice PDF, and status webhooks</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p5_h3">Customer support ticketing and warranty claims pipeline</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-[#353A43] flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Node.js</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A]">Laravel</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">MySQL</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Tailwind</span>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84A] hover:text-[#F5F1E8] transition-colors cursor-pointer" data-project-id="ecommerce">
+                <span data-i18n="projects_btn_details">View System Architecture</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 rtl:rotate-90"></i>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EVENTS & COMMUNITY SECTION (Real Photographs) -->
+        <!-- EVENTS, TECHNOLOGY & COMMUNITY SECTION (REAL PHOTOGRAPHS & VIDEOS) -->
+    <section id="events" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] bg-[#1E222A]/40 relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+          <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="events_badge">
+            Events, Technology & Community
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight mt-3" data-i18n="events_title">
+            Technology Events, Innovation Hubs & Community Journey
+          </h2>
+          <p class="text-[#A8ADB7] text-sm sm:text-base mt-3 leading-relaxed" data-i18n="events_subtitle">
+            A visual story of participation in developer conferences, innovation ecosystems, and technical leadership across regional engineering networks.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap items-center justify-center gap-2 mb-12 reveal-on-scroll">
+          <button type="button" class="event-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-[#E8B84A] text-[#171A20] border border-[#E8B84A] transition-all shadow-md cursor-pointer" data-event-filter="all" data-i18n="events_filter_all">
+            All Highlights & Media
+          </button>
+          <button type="button" class="event-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-[#1E222A] text-[#A8ADB7] border border-[#353A43] hover:border-[#E8B84A] hover:text-[#F5F1E8] transition-all cursor-pointer" data-event-filter="gdg" data-i18n="events_filter_gdg">
+            Google Developer Groups (GDG)
+          </button>
+          <button type="button" class="event-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-[#1E222A] text-[#A8ADB7] border border-[#353A43] hover:border-[#E8B84A] hover:text-[#F5F1E8] transition-all cursor-pointer" data-event-filter="creativa" data-i18n="events_filter_creativa">
+            CREATIVA Innovation Centers
+          </button>
+          <button type="button" class="event-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-[#1E222A] text-[#A8ADB7] border border-[#353A43] hover:border-[#E8B84A] hover:text-[#F5F1E8] transition-all cursor-pointer" data-event-filter="videos" data-i18n="events_filter_videos">
+            Featured Tech Videos
+          </button>
+        </div>
+
+        <!-- Events & Media Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="events-grid">
+          <!-- EVENT ITEM 1: Programming Passion & Web Engineering Video -->
+          <div class="event-card gallery-card glass-panel rounded-2xl overflow-hidden border border-[#353A43] flex flex-col justify-between reveal-on-scroll relative group" data-event-category="videos">
+            <div>
+              <div class="relative aspect-video bg-[#171A20] border-b border-[#353A43] overflow-hidden">
+                <img src="./assets/images/events/tech-event-speaker-discussion.jpg" 
+                     alt="Full-Stack Web Passion" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-black/45 flex items-center justify-center">
+                  <button type="button" 
+                          class="video-trigger-btn w-14 h-14 rounded-full bg-[#E8B84A] text-[#171A20] flex items-center justify-center shadow-lg shadow-[#E8B84A]/30 hover:scale-110 active:scale-95 transition-all play-btn-pulse cursor-pointer" 
+                          data-video-src="https://res.cloudinary.com/uyy2g9kj/video/upload/v1795893811/programming_passion_energetic_tech.mp4" 
+                          data-video-poster="./assets/images/events/tech-event-speaker-discussion.jpg" 
+                          data-video-title="Programming Passion & Full-Stack Engineering" 
+                          data-video-desc="Dynamic highlight showing commitment to clean code, backend reliability, and modern interactive user experiences." 
+                          data-video-badge="Featured Video" 
+                          aria-label="Play Programming Passion Video">
+                    <i data-lucide="play" class="w-6 h-6 fill-current ml-0.5 rtl:ml-0 rtl:mr-0.5"></i>
+                  </button>
+                </div>
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] flex items-center gap-1.5 shadow-md">
+                  <i data-lucide="video" class="w-3.5 h-3.5"></i> Video Reel
+                </span>
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-mono text-[#E8B84A] font-semibold block mb-1">Passion &amp; Craftsmanship</span>
+                <h3 class="text-base sm:text-lg font-bold text-[#F5F1E8] mb-2" data-i18n="video_1_title">Full-Stack Development Passion &amp; System Delivery</h3>
+                <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="video_1_desc">
+                  High-energy showcase highlighting problem-solving mentality, robust backend architecture, and clean user experience execution.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-5 pt-3 border-t border-[#353A43] flex items-center justify-between text-xs text-[#A8ADB7] font-mono">
+              <span class="flex items-center gap-1.5 text-[#E8B84A]"><i data-lucide="zap" class="w-3.5 h-3.5"></i> Web Engineering</span>
+              <span>HD Video</span>
+            </div>
+          </div>
+
+          <!-- EVENT ITEM 2: Keynote & Speaker Highlight Video -->
+          <div class="event-card gallery-card glass-panel rounded-2xl overflow-hidden border border-[#353A43] flex flex-col justify-between reveal-on-scroll delay-100 relative group" data-event-category="videos gdg">
+            <div>
+              <div class="relative aspect-video bg-[#171A20] border-b border-[#353A43] overflow-hidden">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795893853/speaker_highlight_cover_titled.png" 
+                     alt="Speaker Highlight Cover" 
+                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-black/45 flex items-center justify-center">
+                  <button type="button" 
+                          class="video-trigger-btn w-14 h-14 rounded-full bg-[#E8B84A] text-[#171A20] flex items-center justify-center shadow-lg shadow-[#E8B84A]/30 hover:scale-110 active:scale-95 transition-all play-btn-pulse cursor-pointer" 
+                          data-video-src="https://res.cloudinary.com/uyy2g9kj/video/upload/v1795893842/speaker_highlight_final_with_cover.mp4" 
+                          data-video-poster="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795893853/speaker_highlight_cover_titled.png" 
+                          data-video-title="Keynote Speaker Highlights - GDG DevFest" 
+                          data-video-desc="Key presentation moments delivering tech insights and interacting with developers at Google Developer Groups conference." 
+                          data-video-badge="GDG Keynote" 
+                          aria-label="Play Speaker Highlight Video">
+                    <i data-lucide="play" class="w-6 h-6 fill-current ml-0.5 rtl:ml-0 rtl:mr-0.5"></i>
+                  </button>
+                </div>
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] flex items-center gap-1.5 shadow-md">
+                  <i data-lucide="video" class="w-3.5 h-3.5"></i> Speaker Reel
+                </span>
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-mono text-[#E8B84A] font-semibold block mb-1">Keynote &amp; Audience</span>
+                <h3 class="text-base sm:text-lg font-bold text-[#F5F1E8] mb-2" data-i18n="video_2_title">Keynote &amp; Speaker Highlights &bull; GDG DevFest</h3>
+                <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="video_2_desc">
+                  Engaging developers, discussing web software scalability, and inspiring tech learners at GDG DevFest Damanhour.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-5 pt-3 border-t border-[#353A43] flex items-center justify-between text-xs text-[#A8ADB7] font-mono">
+              <span class="flex items-center gap-1.5 text-[#E8B84A]"><i data-lucide="presentation" class="w-3.5 h-3.5"></i> DevFest Speaker</span>
+              <span>GDG Keynote</span>
+            </div>
+          </div>
+
+          <!-- EVENT ITEM 3: GDG DevFest 2024 Keynote Photograph -->
+          <div class="event-card gallery-card glass-panel rounded-2xl overflow-hidden border border-[#353A43] flex flex-col justify-between reveal-on-scroll delay-200" data-event-category="gdg">
+            <div>
+              <div class="gallery-image-trigger relative aspect-[16/10] bg-[#171A20] border-b border-[#353A43] overflow-hidden group cursor-pointer flex items-center justify-center" 
+                   data-img-src="./assets/images/events/gdg-devfest-2024-speaking-keynote.jpg" 
+                   data-caption="Karas speaking at Google Developer Group (GDG) DevFest 2024 Damanhour" 
+                   data-badge="Google DevFest 2024">
+                <img src="./assets/images/events/gdg-devfest-2024-speaking-keynote.jpg" alt="" class="absolute inset-0 w-full h-full object-cover filter blur-xl opacity-35 scale-110 pointer-events-none" aria-hidden="true">
+                <img src="./assets/images/events/gdg-devfest-2024-speaking-keynote.jpg" alt="GDG DevFest 2024 Damanhour Keynote" class="gallery-zoom-target relative z-10 w-full h-full object-contain">
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-20 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md">
+                  Google DevFest 2024
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-20 p-1.5 rounded-lg bg-[#171A20]/85 text-[#F5F1E8]">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-mono text-[#E8B84A] font-semibold block mb-1" data-i18n="event_1_role">Keynote Speaker &amp; Community Participant</span>
+                <h3 class="text-base sm:text-lg font-bold text-[#F5F1E8] mb-2" data-i18n="event_1_title">Google Developer Groups (GDG) DevFest Damanhour</h3>
+                <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="event_1_desc">
+                  Actively engaging audiences and engineers at GDG DevFest 2024 Damanhour on modern web engineering, Laravel ecosystems, and scalable architectures.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-5 pt-3 border-t border-[#353A43] flex items-center justify-between text-xs text-[#A8ADB7] font-mono">
+              <span class="flex items-center gap-1.5 text-[#E8B84A]"><i data-lucide="presentation" class="w-3.5 h-3.5"></i> GDG Community</span>
+              <span>2024</span>
+            </div>
+          </div>
+
+          <!-- EVENT ITEM 4: CREATIVA Digital Egypt Innovation Centers Photograph -->
+          <div class="event-card gallery-card glass-panel rounded-2xl overflow-hidden border border-[#353A43] flex flex-col justify-between reveal-on-scroll" data-event-category="creativa">
+            <div>
+              <div class="gallery-image-trigger relative aspect-[16/10] bg-[#171A20] border-b border-[#353A43] overflow-hidden group cursor-pointer flex items-center justify-center" 
+                   data-img-src="./assets/images/events/creativa-innovation-center-full.jpg" 
+                   data-caption="Karas Ashraf at CREATIVA Digital Egypt Innovation Center" 
+                   data-badge="CREATIVA Digital Egypt">
+                <img src="./assets/images/events/creativa-innovation-center-full.jpg" alt="" class="absolute inset-0 w-full h-full object-cover filter blur-xl opacity-35 scale-110 pointer-events-none" aria-hidden="true">
+                <img src="./assets/images/events/creativa-innovation-center-full.jpg" alt="CREATIVA Innovation Center" class="gallery-zoom-target relative z-10 w-full h-full object-contain object-top">
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-20 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md">
+                  CREATIVA Hub
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-20 p-1.5 rounded-lg bg-[#171A20]/85 text-[#F5F1E8]">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-mono text-[#B77B37] font-semibold block mb-1" data-i18n="event_2_role">Digital Egypt Innovation Hub</span>
+                <h3 class="text-base sm:text-lg font-bold text-[#F5F1E8] mb-2" data-i18n="event_2_title">CREATIVA Digital Egypt Innovation Centers</h3>
+                <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="event_2_desc">
+                  Participating in technology initiatives at CREATIVA Digital Egypt Innovation Centers (مراكز إبداع مصر الرقمية), supporting digital transformation and startup engineering.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-5 pt-3 border-t border-[#353A43] flex items-center justify-between text-xs text-[#A8ADB7] font-mono">
+              <span class="flex items-center gap-1.5 text-[#E8B84A]"><i data-lucide="building-2" class="w-3.5 h-3.5"></i> Digital Egypt</span>
+              <span>CREATIVA</span>
+            </div>
+          </div>
+
+          <!-- EVENT ITEM 5: Tech Community Networking Panel Photograph -->
+          <div class="event-card gallery-card glass-panel rounded-2xl overflow-hidden border border-[#353A43] flex flex-col justify-between reveal-on-scroll delay-100" data-event-category="gdg">
+            <div>
+              <div class="gallery-image-trigger relative aspect-[16/10] bg-[#171A20] border-b border-[#353A43] overflow-hidden group cursor-pointer flex items-center justify-center" 
+                 data-img-src="./assets/images/events/tech-event-networking-panel.jpg" 
+                 data-caption="Developer Community Collaboration and Panel Discussion" 
+                 data-badge="Developer Networking">
+                <img src="./assets/images/events/tech-event-networking-panel.jpg" alt="" class="absolute inset-0 w-full h-full object-cover filter blur-xl opacity-35 scale-110 pointer-events-none" aria-hidden="true">
+                <img src="./assets/images/events/tech-event-networking-panel.jpg" alt="Developer Community Collaboration" class="gallery-zoom-target relative z-10 w-full h-full object-contain">
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-20 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md">
+                  Tech Panel
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-20 p-1.5 rounded-lg bg-[#171A20]/85 text-[#F5F1E8]">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-mono text-[#E8B84A] font-semibold block mb-1">Developer Network</span>
+                <h3 class="text-base sm:text-lg font-bold text-[#F5F1E8] mb-2" data-i18n="event_3_title">Regional Developer Community Collaboration</h3>
+                <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="event_3_desc">
+                  Building lasting professional bonds with forward-thinking developers and technology creators across Egypt.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-5 pt-3 border-t border-[#353A43] flex items-center justify-between text-xs text-[#A8ADB7] font-mono">
+              <span class="flex items-center gap-1.5 text-[#E8B84A]"><i data-lucide="users" class="w-3.5 h-3.5"></i> Peer Network</span>
+              <span>Connected</span>
+            </div>
+          </div>
+
+          <!-- EVENT ITEM 6: Community Gathering Photograph -->
+          <div class="event-card gallery-card glass-panel rounded-2xl overflow-hidden border border-[#353A43] flex flex-col justify-between reveal-on-scroll delay-200" data-event-category="gdg creativa">
+            <div>
+              <div class="gallery-image-trigger relative aspect-[16/10] bg-[#171A20] border-b border-[#353A43] overflow-hidden group cursor-pointer flex items-center justify-center" 
+                   data-img-src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795894442/WhatsApp_Image_2026-11-27_at_8.17.04_PM_1.jpg" 
+                   data-caption="Collaborative Engineering Discussions with Tech Community" 
+                   data-badge="Tech Community">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795894442/WhatsApp_Image_2026-11-27_at_8.17.04_PM_1.jpg" alt="" class="absolute inset-0 w-full h-full object-cover filter blur-xl opacity-35 scale-110 pointer-events-none" aria-hidden="true">
+                <img src="https://res.cloudinary.com/uyy2g9kj/image/upload/v1795894442/WhatsApp_Image_2026-11-27_at_8.17.04_PM_1.jpg" alt="Technical Collaboration" class="gallery-zoom-target relative z-10 w-full h-full object-contain">
+                <span class="absolute top-3 left-3 rtl:left-auto rtl:right-3 z-20 px-2.5 py-1 rounded-md bg-[#171A20]/85 backdrop-blur-md text-[11px] font-mono text-[#E8B84A] border border-[#353A43] shadow-md">
+                  Community Session
+                </span>
+                <span class="absolute bottom-3 right-3 rtl:right-auto rtl:left-3 z-20 p-1.5 rounded-lg bg-[#171A20]/85 text-[#F5F1E8]">
+                  <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                </span>
+              </div>
+              <div class="p-6">
+                <span class="text-xs font-mono text-[#E8B84A] font-semibold block mb-1" data-i18n="photo_additional_badge">Tech Community</span>
+                <h3 class="text-base sm:text-lg font-bold text-[#F5F1E8] mb-2" data-i18n="photo_additional_title">Collaborative Engineering Discussions</h3>
+                <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="photo_additional_desc">
+                  Exchanging technical insights and discussing system architectures with developer peers and community members.
+                </p>
+              </div>
+            </div>
+            <div class="px-6 pb-5 pt-3 border-t border-[#353A43] flex items-center justify-between text-xs text-[#A8ADB7] font-mono">
+              <span class="flex items-center gap-1.5 text-[#E8B84A]"><i data-lucide="users" class="w-3.5 h-3.5"></i> Peer Network</span>
+              <span>Active</span>
+            </div>
+          </div>
+
+        </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- GITHUB & CODE CRAFTSMANSHIP SECTION -->
+    <section id="github" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-on-scroll">
+          <div>
+            <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="github_badge">
+              Code & Open Source
+            </span>
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight mt-3" data-i18n="github_title">
+              GitHub Activity & Code Craftsmanship
+            </h2>
+            <p class="text-[#A8ADB7] text-sm sm:text-base mt-2 max-w-2xl" data-i18n="github_subtitle">
+              Writing clean, testable, object-oriented code following Laravel, PHP, Node.js, and modern web standards.
+            </p>
+          </div>
+
+          <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-xs sm:text-sm bg-[#1E222A] border border-[#353A43] text-[#F5F1E8] hover:border-[#E8B84A] hover:text-[#E8B84A] transition-all shrink-0">
+            <i data-lucide="github" class="w-4 h-4"></i>
+            <span data-i18n="github_profile_btn">View GitHub Profile</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+
+        <!-- 4 Metric Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+          <div class="glass-panel rounded-xl p-5 border border-[#353A43]">
+            <div class="text-base sm:text-lg font-bold text-[#E8B84A]" data-i18n="github_stat_1_val">PHP & Laravel</div>
+            <div class="text-xs text-[#A8ADB7] mt-1" data-i18n="github_stat_1_lbl">Primary Backend Ecosystem</div>
+          </div>
+          <div class="glass-panel rounded-xl p-5 border border-[#353A43]">
+            <div class="text-base sm:text-lg font-bold text-[#E8B84A]" data-i18n="github_stat_2_val">MySQL & NoSQL</div>
+            <div class="text-xs text-[#A8ADB7] mt-1" data-i18n="github_stat_2_lbl">Optimized Database Architecture</div>
+          </div>
+          <div class="glass-panel rounded-xl p-5 border border-[#353A43]">
+            <div class="text-base sm:text-lg font-bold text-[#E8B84A]" data-i18n="github_stat_3_val">Modern Frontend</div>
+            <div class="text-xs text-[#A8ADB7] mt-1" data-i18n="github_stat_3_lbl">Tailwind, Livewire & Next.js</div>
+          </div>
+          <div class="glass-panel rounded-xl p-5 border border-[#353A43]">
+            <div class="text-base sm:text-lg font-bold text-[#E8B84A]" data-i18n="github_stat_4_val">Clean Code</div>
+            <div class="text-xs text-[#A8ADB7] mt-1" data-i18n="github_stat_4_lbl">SOLID Principles & Architecture</div>
+          </div>
+        
+          <!-- PROJECT 6: Jalabiyas Commercial Platform -->
+          <article class="project-card glass-panel glass-card-glow rounded-2xl overflow-hidden flex flex-col justify-between border border-[#353A43] hover:border-[#E8B84A]/50 transition-all duration-300 reveal-on-scroll" data-category="ecommerce business">
+            <div>
+              <div class="blueprint-card h-48 sm:h-56 relative flex items-center justify-center p-6 border-b border-[#353A43] overflow-hidden group">
+                <div class="text-center space-y-2 z-10">
+                  <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-[#171A20] border border-[#353A43] text-[#E8B84A] shadow-md">
+                    <i data-lucide="shopping-bag" class="w-6 h-6"></i>
+                  </div>
+                  <div class="text-xs font-mono text-[#E8B84A] font-medium">Commercial Apparel Showcase</div>
+                  <div class="text-[11px] text-[#A8ADB7] bg-[#1E222A] px-3 py-1 rounded-full border border-[#353A43]">
+                    Verified E-Commerce & Commercial Catalog Platform
+                  </div>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#171A20] to-transparent opacity-60"></div>
+              </div>
+
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-mono font-medium text-[#E8B84A] uppercase tracking-wider" data-i18n="p_jalabiyas_cat">Commercial Platform / E-Commerce</span>
+                  <span class="text-[11px] font-mono text-[#A8ADB7]">Live Platform</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#F5F1E8] mb-3" data-i18n="p_jalabiyas_title">Jalabiyas Commercial Showcase & Platform</h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-5" data-i18n="p_jalabiyas_desc">
+                  A specialized commercial catalog and ordering platform for traditional garments and jalabiyas, designed with instant filtering, product variant showcases, and wholesale inquiries.
+                </p>
+
+                <ul class="space-y-2 text-xs text-[#A8ADB7] mb-6">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_jalabiyas_h1">Product catalog filtering by fabric, size, and style</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_jalabiyas_h2">Measurement intake and customized inquiry flow</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_jalabiyas_h3">Mobile-first responsive purchasing and inquiry funnel</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-[#353A43] flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">PHP</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A]">Laravel</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Tailwind CSS</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">MySQL</span>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84A] hover:text-[#F5F1E8] transition-colors cursor-pointer" data-project-id="jalabiyas">
+                <span data-i18n="projects_btn_details">View System Architecture</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 rtl:rotate-90"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- PROJECT 7: Center Maria — Volunteer Management System -->
+          <article class="project-card glass-panel glass-card-glow rounded-2xl overflow-hidden flex flex-col justify-between border border-[#353A43] hover:border-[#E8B84A]/50 transition-all duration-300 reveal-on-scroll" data-category="app business">
+            <div>
+              <div class="blueprint-card h-48 sm:h-56 relative flex items-center justify-center p-6 border-b border-[#353A43] overflow-hidden group">
+                <div class="text-center space-y-2 z-10">
+                  <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-[#171A20] border border-[#353A43] text-[#E8B84A] shadow-md">
+                    <i data-lucide="users" class="w-6 h-6"></i>
+                  </div>
+                  <div class="text-xs font-mono text-[#E8B84A] font-medium">Volunteer Operations Platform</div>
+                  <div class="text-[11px] text-[#A8ADB7] bg-[#1E222A] px-3 py-1 rounded-full border border-[#353A43]">
+                    Community Management & Organization System
+                  </div>
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-t from-[#171A20] to-transparent opacity-60"></div>
+              </div>
+
+              <div class="p-6 sm:p-7">
+                <div class="flex items-center justify-between gap-2 mb-2">
+                  <span class="text-xs font-mono font-medium text-[#E8B84A] uppercase tracking-wider" data-i18n="p_center_maria_cat">Web Application / Management</span>
+                  <span class="text-[11px] font-mono text-[#A8ADB7]">Operational System</span>
+                </div>
+                <h3 class="text-xl font-bold text-[#F5F1E8] mb-3" data-i18n="p_center_maria_title">Center Maria — Volunteer Management System</h3>
+                <p class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed mb-5" data-i18n="p_center_maria_desc">
+                  An institutional volunteer coordination platform built for community centers to manage member registries, task assignments, event scheduling, and operational communication.
+                </p>
+
+                <ul class="space-y-2 text-xs text-[#A8ADB7] mb-6">
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_center_maria_h1">Volunteer profile registries and skill classification</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_center_maria_h2">Task allocation, event shifts, and attendance logging</span>
+                  </li>
+                  <li class="flex items-start gap-2.5">
+                    <i data-lucide="check-circle-2" class="w-4 h-4 text-[#E8B84A] shrink-0 mt-0.5"></i>
+                    <span data-i18n="p_center_maria_h3">Supervisor dashboards with exportable reporting</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="px-6 sm:px-7 pb-6 pt-4 border-t border-[#353A43] flex flex-wrap items-center justify-between gap-4">
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">PHP</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#E8B84A]/15 border border-[#E8B84A]/30 text-[#E8B84A]">Laravel</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Alpine.js</span>
+                <span class="px-2 py-0.5 rounded text-[11px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">MySQL</span>
+              </div>
+              <button type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#E8B84A] hover:text-[#F5F1E8] transition-colors cursor-pointer" data-project-id="center_maria">
+                <span data-i18n="projects_btn_details">View System Architecture</span>
+                <i data-lucide="arrow-up-right" class="w-4 h-4 rtl:rotate-90"></i>
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Architecture Repositories Presentation -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          
+          <div class="glass-panel rounded-2xl p-6 border border-[#353A43] flex flex-col justify-between hover:border-[#E8B84A]/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="inline-flex items-center gap-1.5 font-mono text-xs text-[#E8B84A] font-semibold">
+                  <i data-lucide="folder-kanban" class="w-3.5 h-3.5"></i>
+                  karas-ashraf / laravel-enterprise-core
+                </span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Public</span>
+              </div>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4">
+                Scalable service layer architecture implementing role-based authentication, audit logs, automated background jobs, and normalized MySQL models.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-[#353A43] flex items-center justify-between text-xs text-[#A8ADB7] font-mono">
+              <span class="flex items-center gap-1 text-[#E8B84A]"><span class="w-2 h-2 rounded-full bg-[#E8B84A]"></span> PHP / Laravel</span>
+              <span>MIT License</span>
+            </div>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-6 border border-[#353A43] flex flex-col justify-between hover:border-[#E8B84A]/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between mb-3">
+                <span class="inline-flex items-center gap-1.5 font-mono text-xs text-[#E8B84A] font-semibold">
+                  <i data-lucide="folder-kanban" class="w-3.5 h-3.5"></i>
+                  karas-ashraf / fullstack-management-portal
+                </span>
+                <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-[#1E222A] border border-[#353A43] text-[#A8ADB7]">Public</span>
+              </div>
+              <p class="text-xs text-[#A8ADB7] leading-relaxed mb-4">
+                Interactive administrative portal built with Livewire and Tailwind CSS, featuring instant calculations, live subscription search, and multi-role operations.
+              </p>
+            </div>
+            <div class="pt-3 border-t border-[#353A43] flex items-center justify-between text-xs text-[#A8ADB7] font-mono">
+              <span class="flex items-center gap-1 text-[#E8B84A]"><span class="w-2 h-2 rounded-full bg-[#E8B84A]"></span> Full-Stack Web App</span>
+              <span>Production Ready</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DEVELOPMENT PROCESS SECTION -->
+    <section id="process" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] bg-[#1E222A]/40 relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+          <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="process_badge">
+            Methodology
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight mt-3" data-i18n="process_title">
+            Structured Full-Stack Development Process
+          </h2>
+          <p class="text-[#A8ADB7] text-sm sm:text-base mt-3 leading-relaxed" data-i18n="process_subtitle">
+            Every project follows a disciplined, transparent 8-stage lifecycle to ensure predictability, code quality, and commercial success.
+          </p>
+        </div>
+
+        <!-- 8 Steps Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <div class="glass-panel rounded-2xl p-6 relative border border-[#353A43] hover:border-[#E8B84A]/40 transition-all reveal-on-scroll">
+            <span class="text-3xl font-mono font-black text-[#353A43] absolute top-4 right-4 rtl:left-4 rtl:right-auto">01</span>
+            <div class="w-10 h-10 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-4">
+              <i data-lucide="compass" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-[#F5F1E8] text-base mb-2" data-i18n="step_1_title">1. Business Requirements</h3>
+            <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="step_1_desc">
+              In-depth discovery session to dissect business objectives, user workflows, operational constraints, and measurable success criteria.
+            </p>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-6 relative border border-[#353A43] hover:border-[#E8B84A]/40 transition-all reveal-on-scroll delay-100">
+            <span class="text-3xl font-mono font-black text-[#353A43] absolute top-4 right-4 rtl:left-4 rtl:right-auto">02</span>
+            <div class="w-10 h-10 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-4">
+              <i data-lucide="file-search" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-[#F5F1E8] text-base mb-2" data-i18n="step_2_title">2. Research & Planning</h3>
+            <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="step_2_desc">
+              Technology selection, technical feasibility analysis, user story mapping, and structured delivery milestone planning.
+            </p>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-6 relative border border-[#353A43] hover:border-[#E8B84A]/40 transition-all reveal-on-scroll delay-200">
+            <span class="text-3xl font-mono font-black text-[#353A43] absolute top-4 right-4 rtl:left-4 rtl:right-auto">03</span>
+            <div class="w-10 h-10 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-4">
+              <i data-lucide="binary" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-[#F5F1E8] text-base mb-2" data-i18n="step_3_title">3. Architecture & DB Design</h3>
+            <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="step_3_desc">
+              Relational data modeling, MySQL schema normalization, index strategies, security policies, and REST API contract specification.
+            </p>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-6 relative border border-[#353A43] hover:border-[#E8B84A]/40 transition-all reveal-on-scroll delay-300">
+            <span class="text-3xl font-mono font-black text-[#353A43] absolute top-4 right-4 rtl:left-4 rtl:right-auto">04</span>
+            <div class="w-10 h-10 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-4">
+              <i data-lucide="layout-template" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-[#F5F1E8] text-base mb-2" data-i18n="step_4_title">4. UI/UX Implementation</h3>
+            <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="step_4_desc">
+              Information architecture, visual hierarchy, mobile-first responsive wireframes, design system consistency, and accessibility standards.
+            </p>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-6 relative border border-[#353A43] hover:border-[#E8B84A]/40 transition-all reveal-on-scroll">
+            <span class="text-3xl font-mono font-black text-[#353A43] absolute top-4 right-4 rtl:left-4 rtl:right-auto">05</span>
+            <div class="w-10 h-10 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-4">
+              <i data-lucide="code-2" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-[#F5F1E8] text-base mb-2" data-i18n="step_5_title">5. Development & Logic</h3>
+            <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="step_5_desc">
+              Clean, modular code execution. Building robust backend services, data validation layers, and responsive interactive frontends.
+            </p>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-6 relative border border-[#353A43] hover:border-[#E8B84A]/40 transition-all reveal-on-scroll delay-100">
+            <span class="text-3xl font-mono font-black text-[#353A43] absolute top-4 right-4 rtl:left-4 rtl:right-auto">06</span>
+            <div class="w-10 h-10 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-4">
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-[#F5F1E8] text-base mb-2" data-i18n="step_6_title">6. QA & Testing</h3>
+            <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="step_6_desc">
+              Cross-browser validation, responsive breakpoint audits, security verification, error logging, and performance benchmarking.
+            </p>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-6 relative border border-[#353A43] hover:border-[#E8B84A]/40 transition-all reveal-on-scroll delay-200">
+            <span class="text-3xl font-mono font-black text-[#353A43] absolute top-4 right-4 rtl:left-4 rtl:right-auto">07</span>
+            <div class="w-10 h-10 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center mb-4">
+              <i data-lucide="rocket" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-[#F5F1E8] text-base mb-2" data-i18n="step_7_title">7. Deployment</h3>
+            <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="step_7_desc">
+              Automated production build, static asset optimization, server/CDN deployment, SSL certification, and domain configuration.
+            </p>
+          </div>
+
+          <div class="glass-panel rounded-2xl p-6 relative border border-[#353A43] hover:border-[#E8B84A]/40 transition-all reveal-on-scroll delay-300">
+            <span class="text-3xl font-mono font-black text-[#353A43] absolute top-4 right-4 rtl:left-4 rtl:right-auto">08</span>
+            <div class="w-10 h-10 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center mb-4">
+              <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+            </div>
+            <h3 class="font-bold text-[#F5F1E8] text-base mb-2" data-i18n="step_8_title">8. Optimization & Maintenance</h3>
+            <p class="text-xs text-[#A8ADB7] leading-relaxed" data-i18n="step_8_desc">
+              Search engine indexing submission, Core Web Vitals audit, speed optimization, and ongoing operational support.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SEO & DIGITAL GROWTH SECTION -->
+    <section id="seo" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <!-- Left Column -->
+          <div class="lg:col-span-6 space-y-6 reveal-on-scroll">
+            <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="seo_badge">
+              Visibility & Growth
+            </span>
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#F5F1E8] tracking-tight leading-tight" data-i18n="seo_title">
+              More Than Development. Built for Visibility and Growth.
+            </h2>
+            <p class="text-[#A8ADB7] text-sm sm:text-base leading-relaxed" data-i18n="seo_subtitle">
+              A beautiful website produces zero business value if your target customers cannot find it. I build websites engineered from the ground up for search engine discovery, speed, and real-world conversion.
+            </p>
+
+            <div class="space-y-4 pt-2">
+              <div class="flex items-start gap-3.5">
+                <div class="w-8 h-8 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="code" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#F5F1E8] text-sm" data-i18n="seo_pillar1_title">Semantic HTML Architecture</h4>
+                  <p class="text-xs text-[#A8ADB7] mt-0.5" data-i18n="seo_pillar1_desc">Logical heading hierarchies (H1-H6), semantic tags, and accessible navigation that search engine crawlers can index effortlessly.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-8 h-8 rounded-lg bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="file-json" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#F5F1E8] text-sm" data-i18n="seo_pillar2_title">Schema.org & Structured Data</h4>
+                  <p class="text-xs text-[#A8ADB7] mt-0.5" data-i18n="seo_pillar2_desc">Rich JSON-LD data informing Google about your organization, services, products, and contact points for rich search snippets.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-8 h-8 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="gauge" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#F5F1E8] text-sm" data-i18n="seo_pillar3_title">Core Web Vitals Optimization</h4>
+                  <p class="text-xs text-[#A8ADB7] mt-0.5" data-i18n="seo_pillar3_desc">Engineered for top Lighthouse performance scores: fast LCP, low CLS, and responsive INP to satisfy Google ranking criteria.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3.5">
+                <div class="w-8 h-8 rounded-lg bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="shield" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-[#F5F1E8] text-sm" data-i18n="seo_pillar4_title">Transparent, Honest Growth</h4>
+                  <p class="text-xs text-[#A8ADB7] mt-0.5" data-i18n="seo_pillar4_desc">No fraudulent 'guaranteed #1 ranking' gimmicks. Instead, I implement the exact technical foundations that Google's algorithm rewards.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-2">
+              <a href="#contact" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-bold text-[#171A20] bg-[#E8B84A] hover:bg-[#d6a538] shadow-md shadow-[#E8B84A]/20 transition-all hover:-translate-y-0.5">
+                <span data-i18n="seo_cta">Let's Improve Your Online Presence</span>
+                <i data-lucide="arrow-right" class="w-4 h-4 rtl:rotate-180"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: SEO Inspection Visual Card -->
+          <div class="lg:col-span-6 reveal-on-scroll delay-100">
+            <div class="glass-panel rounded-2xl p-6 sm:p-8 border border-[#353A43] shadow-2xl relative overflow-hidden">
+              <div class="flex items-center justify-between pb-4 border-b border-[#353A43]">
+                <div class="flex items-center gap-2">
+                  <i data-lucide="check-circle" class="w-5 h-5 text-[#E8B84A]"></i>
+                  <span class="font-bold text-[#F5F1E8] text-sm">Technical SEO Audit Overview</span>
+                </div>
+                <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30">Google Standards Compliant</span>
+              </div>
+
+              <div class="space-y-4 mt-6">
+                <div class="p-4 rounded-xl bg-[#1E222A] border border-[#353A43] flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center font-bold text-xs">99+</span>
+                    <div>
+                      <div class="text-xs font-bold text-[#F5F1E8]">Lighthouse Performance</div>
+                      <div class="text-[11px] text-[#A8ADB7]">Minimal JS execution, modern static asset bundle</div>
+                    </div>
+                  </div>
+                  <span class="text-xs font-mono text-[#E8B84A]">PASSED</span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-[#1E222A] border border-[#353A43] flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center font-bold text-xs">100</span>
+                    <div>
+                      <div class="text-xs font-bold text-[#F5F1E8]">Accessibility & Semantic Flow</div>
+                      <div class="text-[11px] text-[#A8ADB7]">ARIA labels, contrast checks, keyboard friendly</div>
+                    </div>
+                  </div>
+                  <span class="text-xs font-mono text-[#E8B84A]">PASSED</span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-[#1E222A] border border-[#353A43] flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center font-bold text-xs">100</span>
+                    <div>
+                      <div class="text-xs font-bold text-[#F5F1E8]">Search Engine Indexability</div>
+                      <div class="text-[11px] text-[#A8ADB7]">Canonical tags, robots.txt, dynamic sitemap.xml</div>
+                    </div>
+                  </div>
+                  <span class="text-xs font-mono text-[#E8B84A]">PASSED</span>
+                </div>
+
+                <div class="p-4 rounded-xl bg-[#1E222A] border border-[#353A43] flex items-center justify-between">
+                  <div class="flex items-center gap-3">
+                    <span class="w-8 h-8 rounded-lg bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center font-bold text-xs">100</span>
+                    <div>
+                      <div class="text-xs font-bold text-[#F5F1E8]">Schema.org JSON-LD Rich Snippets</div>
+                      <div class="text-[11px] text-[#A8ADB7]">Structured Person & WebSite schemas</div>
+                    </div>
+                  </div>
+                  <span class="text-xs font-mono text-[#E8B84A]">PASSED</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] bg-[#1E222A]/30 relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+          <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="testimonials_badge">
+            Client Trust &amp; Official Recommendations
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight mt-3" data-i18n="testimonials_title">
+            Verified Recommendations &amp; Client Testimonials
+          </h2>
+        </div>
+
+        <!-- Official Recommendation Certificate Card -->
+        <div class="max-w-4xl mx-auto glass-panel rounded-2xl border border-[#E8B84A]/40 overflow-hidden shadow-xl shadow-[#E8B84A]/5 reveal-on-scroll">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center">
+            
+            <!-- Certificate Image Showcase -->
+            <div class="lg:col-span-5 bg-[#171A20] p-4 sm:p-6 border-b lg:border-b-0 lg:border-r rtl:lg:border-r-0 rtl:lg:border-l border-[#353A43] flex flex-col items-center justify-center">
+              <div class="gallery-image-trigger relative rounded-xl overflow-hidden border border-[#353A43] cursor-pointer group shadow-lg max-w-[280px] w-full"
+                   data-img-src="./assets/images/testimonials/church-experience-certificate.jpg"
+                   data-caption="Official Certificate of Software Experience — St. Mary Church in Damanhour (Fr. Joachim Beshara)"
+                   data-badge="Official Recommendation">
+                <img src="./assets/images/testimonials/church-experience-certificate.jpg" 
+                     alt="Official Church Recommendation Certificate" 
+                     class="w-full h-auto object-contain group-hover:scale-105 transition-transform duration-300">
+                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                  <span class="px-3 py-1.5 rounded-lg bg-[#E8B84A] text-[#171A20] text-xs font-bold shadow-md flex items-center gap-1.5">
+                    <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i>
+                    <span data-i18n="testimonials_church_view_btn">Enlarge Document</span>
+                  </span>
+                </div>
+              </div>
+              <div class="mt-3 flex items-center gap-2 text-[11px] font-mono text-[#E8B84A]">
+                <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+                <span data-i18n="testimonials_church_badge">Verified Official Endorsement</span>
+              </div>
+            </div>
+
+            <!-- Certificate Details & Official Quote -->
+            <div class="lg:col-span-7 p-6 sm:p-8 space-y-4">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded text-xs font-mono font-semibold bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="testimonials_church_status">
+                  Production In-Use System
+                </span>
+                <span class="text-xs text-[#A8ADB7] font-mono" data-i18n="testimonials_church_date">
+                  November 26, 2026
+                </span>
+              </div>
+
+              <h3 class="text-lg sm:text-xl font-bold text-[#F5F1E8]" data-i18n="testimonials_church_title">
+                Official Software Experience Certificate &amp; Endorsement
+              </h3>
+
+              <div class="p-4 rounded-xl bg-[#171A20]/80 border border-[#353A43] relative">
+                <i data-lucide="quote" class="w-6 h-6 text-[#E8B84A]/25 absolute top-3 right-3 rtl:right-auto rtl:left-3"></i>
+                <blockquote class="text-xs sm:text-sm text-[#F5F1E8] leading-relaxed italic pr-6 rtl:pr-0 rtl:pl-6" data-i18n="testimonials_church_body">
+                  "The Church of the Virgin Mary in Damanhour certifies that Brother Eng. Karas Ashraf Yaqoub, Software Engineer, developed specialized software for the library serving tutoring groups for students and teachers. He handled all requirements, refined what needed modification, and the system is now in its final production release operating with complete success. May the Lord bless his work and grant him continued success."
+                </blockquote>
+              </div>
+
+              <div class="pt-2 border-t border-[#353A43] flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs">
+                <div>
+                  <h4 class="font-bold text-[#F5F1E8]" data-i18n="testimonials_church_signatory">
+                    Fr. Joachim Beshara (Parish Priest)
+                  </h4>
+                  <p class="text-[11px] text-[#A8ADB7]" data-i18n="testimonials_church_issuer">
+                    St. Mary Church, Damanhour — Diocese of Beheira &amp; Dependencies
+                  </p>
+                </div>
+                <div class="text-[11px] font-mono text-[#E8B84A] flex items-center gap-1.5">
+                  <i data-lucide="award" class="w-4 h-4 text-[#E8B84A]"></i>
+                  <span data-i18n="testimonials_church_system">Tutoring Groups &amp; Library System</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="contact" class="py-20 px-4 sm:px-6 lg:px-8 border-t border-[#353A43] relative">
+      <div class="max-w-7xl mx-auto">
+        
+        <!-- Header -->
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+          <span class="px-3 py-1 rounded-md text-xs font-semibold tracking-wider uppercase bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30" data-i18n="contact_badge">
+            Get in Touch
+          </span>
+          <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#F5F1E8] tracking-tight mt-3" data-i18n="contact_title">
+            Let's Build Something Exceptional Together
+          </h2>
+          <p class="text-[#A8ADB7] text-sm sm:text-base mt-3 leading-relaxed" data-i18n="contact_subtitle">
+            Have a project in mind, need a custom management platform, or want to elevate your online visibility? Let's discuss your requirements.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          
+          <!-- Channels & Direct Info -->
+          <div class="lg:col-span-5 space-y-4 reveal-on-scroll">
+            
+            <!-- WhatsApp -->
+            <div class="glass-panel rounded-2xl p-5 flex items-center justify-between border border-[#353A43]">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center shrink-0">
+                  <i data-lucide="message-square" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-[#A8ADB7]" data-i18n="contact_channel_whatsapp">WhatsApp Direct</div>
+                  <div id="contact-val-whatsapp" class="text-sm font-semibold text-[#F5F1E8]" data-raw-value="+201211440579" data-i18n="contact_channel_whatsapp_val">+20 121 144 0579</div>
+                </div>
+              </div>
+              <a href="https://wa.me/201211440579?text=Hello%20Karas%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener noreferrer" class="whatsapp-dynamic-link px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-[#25D366]/15 text-[#25D366] border border-[#25D366]/30 hover:bg-[#25D366] hover:text-white transition-all flex items-center gap-1.5">
+                <i data-lucide="message-circle" class="w-3.5 h-3.5"></i>
+                <span data-i18n="contact_chat_now">Start Chat</span>
+              </a>
+            </div>
+
+            <!-- Email -->
+            <div class="glass-panel rounded-2xl p-5 flex items-center justify-between border border-[#353A43]">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#B77B37]/20 text-[#E8B84A] flex items-center justify-center shrink-0">
+                  <i data-lucide="mail" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-[#A8ADB7]" data-i18n="contact_channel_email">Email Address</div>
+                  <div id="contact-val-email" class="text-sm font-semibold text-[#F5F1E8] truncate max-w-[200px] sm:max-w-xs" data-raw-value="karasdeveloperwebsite@gmail.com" data-i18n="contact_channel_email_val">karasdeveloperwebsite@gmail.com</div>
+                </div>
+              </div>
+              <button type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#1E222A] text-[#F5F1E8] border border-[#353A43] hover:text-[#E8B84A] transition-colors cursor-pointer" data-copy-target="contact-val-email" data-i18n="contact_copy_btn">
+                Copy
+              </button>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="glass-panel rounded-2xl p-5 flex items-center justify-between border border-[#353A43]">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#E8B84A]/15 text-[#E8B84A] flex items-center justify-center shrink-0">
+                  <i data-lucide="linkedin" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-[#A8ADB7]" data-i18n="contact_channel_linkedin">LinkedIn Profile</div>
+                  <div class="text-sm font-semibold text-[#F5F1E8]" data-i18n="contact_channel_linkedin_val">linkedin.com/in/karas-ashraf</div>
+                </div>
+              </div>
+              <a href="https://linkedin.com/in/karas-ashraf" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#1E222A] text-[#F5F1E8] border border-[#353A43] hover:text-[#E8B84A] transition-colors">
+                Visit
+              </a>
+            </div>
+
+            <!-- GitHub -->
+            <div class="glass-panel rounded-2xl p-5 flex items-center justify-between border border-[#353A43]">
+              <div class="flex items-center gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-[#1E222A] text-[#F5F1E8] flex items-center justify-center shrink-0">
+                  <i data-lucide="github" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-[#A8ADB7]" data-i18n="contact_channel_github">GitHub Repository</div>
+                  <div class="text-sm font-semibold text-[#F5F1E8]" data-i18n="contact_channel_github_val">github.com/karas-ashraf</div>
+                </div>
+              </div>
+              <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#1E222A] text-[#F5F1E8] border border-[#353A43] hover:text-[#E8B84A] transition-colors">
+                Visit
+              </a>
+            </div>
+
+          </div>
+
+          <!-- Contact Form -->
+          <div class="lg:col-span-7 glass-panel rounded-2xl p-6 sm:p-8 border border-[#353A43] reveal-on-scroll delay-100">
+            <form id="contact-form" class="space-y-4">
+              
+              <!-- Status message container -->
+              <div id="form-status" class="hidden p-4 rounded-xl border text-xs leading-relaxed"></div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="form-name" class="block text-xs font-medium text-[#F5F1E8] mb-1.5" data-i18n="form_label_name">Full Name</label>
+                  <input type="text" id="form-name" name="name" required placeholder="e.g. John Smith" data-i18n-placeholder="form_placeholder_name" class="w-full px-4 py-2.5 rounded-xl bg-[#171A20] border border-[#353A43] text-[#F5F1E8] placeholder-[#A8ADB7] text-sm focus:outline-none focus:border-[#E8B84A] transition-colors">
+                </div>
+                <div>
+                  <label for="form-email" class="block text-xs font-medium text-[#F5F1E8] mb-1.5" data-i18n="form_label_email">Email Address</label>
+                  <input type="email" id="form-email" name="email" required placeholder="e.g. john@business.com" data-i18n-placeholder="form_placeholder_email" class="w-full px-4 py-2.5 rounded-xl bg-[#171A20] border border-[#353A43] text-[#F5F1E8] placeholder-[#A8ADB7] text-sm focus:outline-none focus:border-[#E8B84A] transition-colors">
+                </div>
+              </div>
+
+              <div>
+                <label for="form-project-type" class="block text-xs font-medium text-[#F5F1E8] mb-1.5" data-i18n="form_label_project_type">Project Type</label>
+                <select id="form-project-type" name="project_type" class="w-full px-4 py-2.5 rounded-xl bg-[#171A20] border border-[#353A43] text-[#F5F1E8] text-sm focus:outline-none focus:border-[#E8B84A] transition-colors">
+                  <option value="custom_website" data-i18n="form_type_website">Custom Business Website</option>
+                  <option value="full_stack_app" data-i18n="form_type_webapp">Complete Web Application (Full-Stack)</option>
+                  <option value="laravel_backend" data-i18n="form_type_laravel">Laravel Backend & Systems</option>
+                  <option value="admin_dashboard" data-i18n="form_type_dashboard">Admin Dashboard / Management System</option>
+                  <option value="ecommerce_platform" data-i18n="form_type_ecommerce">E-Commerce & Digital Store</option>
+                  <option value="seo_optimization" data-i18n="form_type_seo">Technical SEO & Speed Optimization</option>
+                  <option value="other" data-i18n="form_type_other">Other Custom Solution</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="form-message" class="block text-xs font-medium text-[#F5F1E8] mb-1.5" data-i18n="form_label_message">Project Requirements & Overview</label>
+                <textarea id="form-message" name="message" rows="4" required placeholder="Describe your project objectives, timeline, required features, and operational requirements..." data-i18n-placeholder="form_placeholder_message" class="w-full px-4 py-2.5 rounded-xl bg-[#171A20] border border-[#353A43] text-[#F5F1E8] placeholder-[#A8ADB7] text-sm focus:outline-none focus:border-[#E8B84A] transition-colors"></textarea>
+              </div>
+
+              <div class="pt-2">
+                <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-xl font-bold text-[#171A20] bg-[#E8B84A] hover:bg-[#d6a538] shadow-md shadow-[#E8B84A]/20 transition-all hover:-translate-y-0.5 cursor-pointer">
+                  <span data-i18n="form_submit">Send Message</span>
+                  <i data-lucide="send" class="w-4 h-4 rtl:rotate-180"></i>
+                </button>
+              </div>
+
+              <p class="text-[11px] text-[#A8ADB7] pt-2" data-i18n="form_note">
+                ⚡ Static Deployment Ready: Configurable with Formspree, Netlify Forms, or direct email routing.
+              </p>
+
+            </form>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-[#353A43] bg-[#171A20] py-12 px-4 sm:px-6 lg:px-8 text-xs text-[#A8ADB7] z-10">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8 pb-12 border-b border-[#353A43]">
+      
+      <!-- Brand & Mission -->
+      <div class="md:col-span-5 space-y-3">
+        <a href="#home" class="flex items-center gap-2">
+          <span class="w-7 h-7 rounded-lg bg-gradient-to-br from-[#E8B84A] to-[#B77B37] flex items-center justify-center font-mono font-bold text-[#171A20] text-xs shadow-md">K</span>
+          <span class="font-extrabold text-lg text-[#F5F1E8]">KARAS<span class="text-[#E8B84A]">.</span></span>
+        </a>
+        <p class="text-[#A8ADB7] text-xs leading-relaxed max-w-sm" data-i18n="footer_tagline">
+          Full-Stack Web Developer specializing in complete web applications, custom management dashboards, modern websites, and database-driven systems.
+        </p>
+        <div class="text-[11px] text-[#E8B84A] flex items-center gap-1.5 pt-1">
+          <span class="w-2 h-2 rounded-full bg-[#E8B84A] animate-subtle-pulse"></span>
+          <span>Full-Stack &bull; PHP & Laravel &bull; Node.js &bull; MySQL &bull; Modern Frontend</span>
+        </div>
+        
+        <!-- Social Profiles Row -->
+        <div class="flex items-center gap-2 pt-2">
+          <a href="https://www.linkedin.com/in/karas-developer-website-83bb84452/" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-[#1E222A] border border-[#353A43] flex items-center justify-center text-[#A8ADB7] hover:text-[#0077B5] hover:border-[#0077B5]/60 transition-colors" aria-label="LinkedIn Profile" title="LinkedIn">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
+          </a>
+          <a href="https://www.facebook.com/karaas.ashraf/" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-[#1E222A] border border-[#353A43] flex items-center justify-center text-[#A8ADB7] hover:text-[#1877F2] hover:border-[#1877F2]/60 transition-colors" aria-label="Facebook Profile" title="Facebook">
+            <i data-lucide="facebook" class="w-4 h-4"></i>
+          </a>
+          <a href="https://github.com/karas-ashraf" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-lg bg-[#1E222A] border border-[#353A43] flex items-center justify-center text-[#A8ADB7] hover:text-[#E8B84A] hover:border-[#E8B84A]/60 transition-colors" aria-label="GitHub Repositories" title="GitHub">
+            <i data-lucide="github" class="w-4 h-4"></i>
+          </a>
+          <a href="https://wa.me/201211440579?text=Hello%20Karas%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20with%20you." target="_blank" rel="noopener noreferrer" class="whatsapp-dynamic-link w-8 h-8 rounded-lg bg-[#1E222A] border border-[#353A43] flex items-center justify-center text-[#A8ADB7] hover:text-[#25D366] hover:border-[#25D366]/60 transition-colors" aria-label="WhatsApp Direct" title="WhatsApp">
+            <i data-lucide="message-square" class="w-4 h-4"></i>
+          </a>
+          <a href="mailto:karasdeveloperwebsite@gmail.com" class="w-8 h-8 rounded-lg bg-[#1E222A] border border-[#353A43] flex items-center justify-center text-[#A8ADB7] hover:text-[#E8B84A] hover:border-[#E8B84A]/60 transition-colors" aria-label="Direct Email" title="Email">
+            <i data-lucide="mail" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Nav -->
+      <div class="md:col-span-3 space-y-2">
+        <h4 class="font-bold text-[#F5F1E8] text-xs uppercase tracking-wider" data-i18n="footer_quick_links">Quick Navigation</h4>
+        <ul class="space-y-1.5 text-xs text-[#A8ADB7]">
+          <li><a href="#about" class="hover:text-[#E8B84A] transition-colors" data-i18n="nav_about">About Karas</a></li>
+          <li><a href="#services" class="hover:text-[#E8B84A] transition-colors" data-i18n="nav_services">Services</a></li>
+          <li><a href="#skills" class="hover:text-[#E8B84A] transition-colors" data-i18n="nav_skills">Technical Skills</a></li>
+          <li><a href="#projects" class="hover:text-[#E8B84A] transition-colors" data-i18n="nav_projects">Selected Projects</a></li>
+          <li><a href="#events" class="hover:text-[#E8B84A] transition-colors" data-i18n="nav_events">Events & Community</a></li>
+          <li><a href="#github" class="hover:text-[#E8B84A] transition-colors" data-i18n="nav_github">GitHub Activity</a></li>
+        </ul>
+      </div>
+
+      <!-- Core Services List -->
+      <div class="md:col-span-4 space-y-2">
+        <h4 class="font-bold text-[#F5F1E8] text-xs uppercase tracking-wider" data-i18n="footer_services">Core Services</h4>
+        <ul class="space-y-1.5 text-xs text-[#A8ADB7]">
+          <li>Complete Business Websites & Web Applications</li>
+          <li>Custom Admin Dashboards & Management Systems</li>
+          <li>Laravel Backend Engineering & Service Layer</li>
+          <li>Node.js & Express API Microservices</li>
+          <li>MySQL Schema Design & Optimization</li>
+          <li>Reactive Frontends with Tailwind, Livewire & Next.js</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Copyright & Disclaimer -->
+    <div class="max-w-7xl mx-auto pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#A8ADB7]">
+      <div>
+        © 2026 Karas Ashraf Yaqoub. <span data-i18n="footer_rights">All rights reserved.</span>
+      </div>
+      <div class="text-center sm:text-right" data-i18n="footer_built_with">
+        Crafted with modern HTML5, Tailwind CSS, and clean JavaScript. Engineered for performance and static deployment.
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DEEP-DIVE MODAL -->
+  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true">
+    <div id="modal-backdrop" class="fixed inset-0 bg-[#171A20]/80 backdrop-blur-md transition-opacity"></div>
+    
+    <div class="relative w-full max-w-2xl bg-[#1E222A] border border-[#353A43] rounded-2xl shadow-2xl p-6 sm:p-8 max-h-[90vh] overflow-y-auto z-10 space-y-5">
+      
+      <!-- Modal Header -->
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-[#353A43]">
+        <div>
+          <span id="modal-category" class="text-xs font-mono text-[#E8B84A] uppercase tracking-wider">Category</span>
+          <h3 id="modal-title" class="text-xl sm:text-2xl font-bold text-[#F5F1E8] mt-1">Project Title</h3>
+        </div>
+        
+      <!-- Modal Project Mockup Cover -->
+      <img id="modal-cover-img" src="" alt="" class="w-full max-h-[260px] object-cover rounded-xl border border-[#353A43] mb-4 hidden shadow-lg">
+<button id="modal-close-btn" type="button" aria-label="Close modal" class="p-2 rounded-lg text-[#A8ADB7] hover:text-[#F5F1E8] bg-[#252A32] hover:bg-[#353A43] cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Problem / Summary -->
+      <div>
+        <h4 class="text-xs font-mono text-[#A8ADB7] uppercase tracking-wider mb-1">Architecture Summary</h4>
+        <p id="modal-summary" class="text-xs sm:text-sm text-[#F5F1E8] leading-relaxed"></p>
+      </div>
+
+      <!-- Challenge -->
+      <div class="p-3.5 rounded-xl bg-[#171A20] border border-[#353A43]">
+        <h4 class="text-xs font-semibold text-[#E8B84A] mb-1">Engineering Problem Solved</h4>
+        <p id="modal-challenges" class="text-xs text-[#A8ADB7] leading-relaxed"></p>
+      </div>
+
+      <!-- Architecture Modules Breakdown -->
+      <div>
+        <h4 class="text-xs font-mono text-[#A8ADB7] uppercase tracking-wider mb-2">Key System Modules</h4>
+        <ul id="modal-architecture-list" class="space-y-2.5"></ul>
+      </div>
+
+      <!-- Tech Stack -->
+      <div>
+        <h4 class="text-xs font-mono text-[#A8ADB7] uppercase tracking-wider mb-2">Technology Stack</h4>
+        <div id="modal-tech-stack" class="flex flex-wrap gap-2"></div>
+      </div>
+
+      <!-- Notice -->
+      <div class="pt-4 border-t border-[#353A43] flex items-center gap-2 text-xs text-[#E8B84A] font-mono">
+        <i data-lucide="info" class="w-4 h-4 shrink-0"></i>
+        <span id="modal-notice">Production System Architecture.</span>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- PROFESSIONAL RESUME (CV) MODAL -->
+  <div id="resume-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true">
+    <div id="resume-backdrop" class="fixed inset-0 bg-[#171A20]/85 backdrop-blur-md transition-opacity no-print"></div>
+    
+    <div id="resume-modal-container" class="relative w-full max-w-4xl bg-[#1E222A] border border-[#353A43] rounded-2xl shadow-2xl max-h-[92vh] overflow-y-auto z-10 p-6 sm:p-10 space-y-8">
+      
+      <!-- Top Action Bar (No Print) -->
+      <div class="flex items-center justify-between pb-4 border-b border-[#353A43] no-print">
+        <div class="flex items-center gap-2">
+          <i data-lucide="file-text" class="w-5 h-5 text-[#E8B84A]"></i>
+          <span class="font-bold text-[#F5F1E8] text-sm" data-i18n="resume_title">Professional Resume / Curriculum Vitae</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="resume-print-btn" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-bold bg-[#E8B84A] text-[#171A20] hover:bg-[#d6a538] transition-colors cursor-pointer shadow-md">
+            <i data-lucide="printer" class="w-3.5 h-3.5"></i>
+            <span data-i18n="resume_btn_print">Print / Save PDF</span>
+          </button>
+          <button id="resume-close-btn" type="button" aria-label="Close resume" class="p-2 rounded-lg text-[#A8ADB7] hover:text-[#F5F1E8] bg-[#252A32] hover:bg-[#353A43] cursor-pointer">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Resume Header Section -->
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-[#353A43] print-bg-light">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#F5F1E8] print-text-dark">Karas Ashraf Yaqoub</h2>
+          <p class="text-[#E8B84A] font-semibold text-base mt-1" data-i18n="resume_subtitle">Karas Ashraf Yaqoub — Full-Stack Web Developer</p>
+          <p class="text-xs text-[#A8ADB7] mt-1 flex flex-wrap items-center gap-3">
+            <span class="flex items-center gap-1"><i data-lucide="mail" class="w-3.5 h-3.5 text-[#E8B84A]"></i> karasdeveloperwebsite@gmail.com</span>
+            <span class="flex items-center gap-1"><i data-lucide="message-square" class="w-3.5 h-3.5 text-[#25D366]"></i> +20 121 144 0579</span>
+            <span class="flex items-center gap-1"><i data-lucide="linkedin" class="w-3.5 h-3.5 text-[#0077B5]"></i> linkedin.com/in/karas-developer-website-83bb84452</span>
+            <span class="flex items-center gap-1"><i data-lucide="facebook" class="w-3.5 h-3.5 text-[#1877F2]"></i> facebook.com/karaas.ashraf</span>
+            <span class="flex items-center gap-1"><i data-lucide="github" class="w-3.5 h-3.5 text-[#E8B84A]"></i> github.com/karas-ashraf</span>
+          </p>
+        </div>
+        <div class="shrink-0 text-right rtl:text-left text-xs font-mono text-[#A8ADB7]">
+          <span class="px-2.5 py-1 rounded-md bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30">Full-Stack Web Developer</span>
+        </div>
+      </div>
+
+      <!-- Professional Summary -->
+      <div>
+        <h3 class="text-xs font-mono uppercase tracking-wider text-[#E8B84A] font-bold mb-2 flex items-center gap-1.5" data-i18n="resume_summary_title">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Professional Summary
+        </h3>
+        <p class="text-xs sm:text-sm text-[#F5F1E8] leading-relaxed print-text-dark" data-i18n="resume_summary_body">
+          I'm Karas Ashraf Yaqoub, a Full-Stack Web Developer specializing in building complete web applications, modern websites, administrative dashboards, and integrated management systems. I transform ideas into real-world digital products, covering the entire development process — from user interfaces and user experience to backend architecture, database design, and complete application development.
+        </p>
+      </div>
+
+      <!-- Technical Skills Grid -->
+      <div>
+        <h3 class="text-xs font-mono uppercase tracking-wider text-[#E8B84A] font-bold mb-3 flex items-center gap-1.5" data-i18n="resume_skills_title">
+          <i data-lucide="cpu" class="w-3.5 h-3.5"></i> Technical Stack & Foundations
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+          <div class="p-3.5 rounded-xl bg-[#171A20] border border-[#353A43] print-bg-light">
+            <h4 class="font-bold text-[#F5F1E8] mb-1.5 print-text-dark">Frontend</h4>
+            <p class="text-[#A8ADB7] print-text-dark">HTML, CSS, JavaScript, Tailwind CSS, Alpine.js, Livewire, Next.js, Responsive & Mobile-First, RTL/LTR.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[#171A20] border border-[#353A43] print-bg-light">
+            <h4 class="font-bold text-[#F5F1E8] mb-1.5 print-text-dark">PHP Ecosystem</h4>
+            <p class="text-[#A8ADB7] print-text-dark">PHP, Laravel, MySQL, Relational Schema Design, Normalization, Query Tuning, Eloquent ORM.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[#171A20] border border-[#353A43] print-bg-light">
+            <h4 class="font-bold text-[#F5F1E8] mb-1.5 print-text-dark">Node.js Ecosystem</h4>
+            <p class="text-[#A8ADB7] print-text-dark">Node.js, Express.js, NoSQL technologies, Async API endpoints, Modular routing, Middleware.</p>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[#171A20] border border-[#353A43] print-bg-light">
+            <h4 class="font-bold text-[#F5F1E8] mb-1.5 print-text-dark">Software Engineering</h4>
+            <p class="text-[#A8ADB7] print-text-dark">OOP, REST APIs, SOLID Principles, Design Patterns, Database Design, Clean Code, Git & GitHub.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience & Real Projects -->
+      <div>
+        <h3 class="text-xs font-mono uppercase tracking-wider text-[#E8B84A] font-bold mb-3 flex items-center gap-1.5" data-i18n="resume_exp_title">
+          <i data-lucide="briefcase" class="w-3.5 h-3.5"></i> Real-World Experience & Projects
+        </h3>
+        <div class="space-y-4 text-xs sm:text-sm">
+          
+          <div class="p-4 rounded-xl bg-[#171A20] border border-[#353A43] print-bg-light">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1.5">
+              <h4 class="font-bold text-[#F5F1E8] print-text-dark text-sm sm:text-base">Full-Stack Web Developer &mdash; Complete Web Products & Platforms</h4>
+              <span class="text-xs font-mono text-[#E8B84A]">Full Lifecycle Delivery</span>
+            </div>
+            <ul class="list-disc list-inside space-y-1.5 text-xs text-[#A8ADB7] print-text-dark">
+              <li>Architected and developed complete web applications, business platforms, and custom <strong>Education Management Systems</strong> with multi-role dashboards, automated payroll compensation calculations, and student subscription cycles.</li>
+              <li>Engineered <strong>E-Commerce & After-Sales Platforms</strong> managing complete purchase workflows, installation dispatch scheduling, and warranty service ticket portals.</li>
+              <li>Designed and modeled relational database schemas in <strong>MySQL</strong> and integrated NoSQL solutions for optimal querying performance and 100% data integrity.</li>
+              <li>Engineered interactive frontends using <strong>Tailwind CSS, Livewire, Alpine.js, and modern JavaScript</strong>, achieving fast initial rendering and smooth user experiences.</li>
+              <li>Built and integrated standardized <strong>RESTful JSON APIs</strong>, payment gateway connectors, and authentication layers following SOLID principles and clean code.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Events & Community Participation -->
+      <div>
+        <h3 class="text-xs font-mono uppercase tracking-wider text-[#E8B84A] font-bold mb-2 flex items-center gap-1.5" data-i18n="resume_events_title">
+          <i data-lucide="presentation" class="w-3.5 h-3.5"></i> Technology Events & Community Participation
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+          <div class="p-3 rounded-lg bg-[#171A20] border border-[#353A43] print-bg-light">
+            <strong class="text-[#F5F1E8] block print-text-dark">Google Developer Groups (GDG) DevFest 2024 Damanhour</strong>
+            <span class="text-[#A8ADB7] print-text-dark">Active speaker and participant engaged in sessions on modern cloud and web architecture.</span>
+          </div>
+          <div class="p-3 rounded-lg bg-[#171A20] border border-[#353A43] print-bg-light">
+            <strong class="text-[#F5F1E8] block print-text-dark">CREATIVA Digital Egypt Innovation Centers</strong>
+            <span class="text-[#A8ADB7] print-text-dark">Participation in regional technology hub events supporting innovation and digital transformation.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education -->
+      <div>
+        <h3 class="text-xs font-mono uppercase tracking-wider text-[#E8B84A] font-bold mb-2 flex items-center gap-1.5" data-i18n="resume_edu_title">
+          <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i> Education & Academic Foundation
+        </h3>
+        <div class="p-3.5 rounded-xl bg-[#171A20] border border-[#353A43] flex items-center justify-between text-xs print-bg-light">
+          <div>
+            <h4 class="font-bold text-[#F5F1E8] print-text-dark">Higher Institute of Engineering & Technology (King Mariout)</h4>
+            <p class="text-[#A8ADB7] print-text-dark">Degree in Engineering / Technology &bull; Strong mathematical, analytical, and software modeling foundation.</p>
+          </div>
+          <span class="text-xs font-mono text-[#E8B84A] shrink-0">Graduate</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- IMAGE LIGHTBOX MODAL -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-8" role="dialog" aria-modal="true">
+    <div id="lightbox-backdrop" class="fixed inset-0 bg-[#171A20]/90 backdrop-blur-md transition-opacity"></div>
+    <div class="relative z-10 max-w-4xl max-h-[90vh] flex flex-col items-center">
+      <button id="lightbox-close-btn" type="button" aria-label="Close image" class="absolute -top-12 right-0 p-2 text-[#A8ADB7] hover:text-[#F5F1E8] bg-[#1E222A] rounded-full border border-[#353A43] cursor-pointer">
+        <i data-lucide="x" class="w-5 h-5"></i>
+      </button>
+      <img id="lightbox-img" src="" alt="Enlarged view" class="max-w-full max-h-[80vh] rounded-xl object-contain shadow-2xl border border-[#353A43]">
+      <p id="lightbox-caption" class="text-xs sm:text-sm text-[#F5F1E8] mt-3 text-center font-medium"></p>
+    </div>
+  </div>
+
+  <!-- Main JavaScript Bundle -->
+  <script type="module" src="./src/js/main.js"></script>
+
+  <!-- FLOATING WHATSAPP BUTTON (DESKTOP & MOBILE, RTL AWARE) -->
+  <aside class="whatsapp-float-container fixed bottom-6 right-6 rtl:right-auto rtl:left-6 z-50 flex items-center gap-3">
+    <div class="whatsapp-tooltip glass-panel px-3.5 py-2 rounded-xl text-xs font-semibold text-[#F5F1E8] border border-[#353A43] shadow-2xl hidden sm:flex items-center gap-2 whitespace-nowrap bg-[#171A20]/95 backdrop-blur-md">
+      <span class="w-2 h-2 rounded-full bg-[#25D366] animate-pulse"></span>
+      <span data-i18n="whatsapp_tooltip">Let's Talk on WhatsApp</span>
+    </div>
+    <a href="https://wa.me/201211440579?text=Hello%20Karas%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project%20with%20you." 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       class="whatsapp-float-btn whatsapp-pulse whatsapp-dynamic-link w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-110 active:scale-95 bg-[#25D366] text-white" 
+       aria-label="Chat with Karas on WhatsApp" 
+       title="Let's Talk on WhatsApp">
+      <!-- Official WhatsApp SVG icon -->
+      <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+        <path d="M12.031 2C6.516 2 2.016 6.5 2.016 12.016c0 1.766.46 3.491 1.332 5.015L2 22l5.125-1.344a10.003 10.003 0 004.906 1.36h.005c5.516 0 10.016-4.5 10.016-10.016 0-2.673-1.042-5.186-2.933-7.078A9.957 9.957 0 0012.031 2zm0 18.25c-1.503 0-2.98-.4-4.275-1.168l-.307-.183-3.176.833.847-3.095-.2-.319a8.214 8.214 0 01-1.258-4.302c0-4.55 3.702-8.25 8.255-8.25 2.204 0 4.276.86 5.834 2.418a8.22 8.22 0 012.42 5.832c0 4.551-3.702 8.25-8.34 8.25zm4.524-6.177c-.248-.124-1.468-.724-1.696-.807-.228-.083-.394-.124-.56.124-.166.248-.642.807-.787.973-.145.166-.29.186-.538.062a6.764 6.764 0 01-1.996-1.231 7.458 7.458 0 01-1.382-1.722c-.145-.248-.015-.382.109-.506.111-.112.248-.29.373-.435.124-.145.166-.248.248-.415.083-.166.042-.31-.02-.435-.063-.124-.56-1.35-.768-1.848-.202-.486-.407-.42-.56-.428l-.477-.008c-.166 0-.435.062-.663.31-.228.248-.87.85-.87 2.074 0 1.224.891 2.406 1.015 2.572.124.166 1.751 2.673 4.242 3.748.592.256 1.055.409 1.417.524.596.19 1.138.163 1.567.099.478-.071 1.468-.6 1.676-1.18.207-.58.207-1.077.145-1.18-.062-.104-.228-.166-.477-.29z"/>
+      </svg>
+    </a>
+  </aside>
+
+
+    <!-- DEDICATED HIGH-PERFORMANCE VIDEO PLAYER MODAL -->
+    <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+      <div id="video-backdrop" class="fixed inset-0 bg-black/85 backdrop-blur-md transition-opacity"></div>
+      <div class="relative z-10 w-full max-w-4xl bg-[#1E222A] rounded-2xl border border-[#353A43] overflow-hidden shadow-2xl flex flex-col max-h-[92vh]">
+        <!-- Modal Top Bar -->
+        <div class="flex items-center justify-between px-4 sm:px-6 py-3.5 border-b border-[#353A43] bg-[#171A20]">
+          <div class="flex items-center space-x-3 rtl:space-x-reverse min-w-0 pr-4 rtl:pr-0 rtl:pl-4">
+            <span id="video-modal-badge" class="px-2.5 py-1 rounded text-xs font-semibold font-mono bg-[#E8B84A]/15 text-[#E8B84A] border border-[#E8B84A]/30 shrink-0">
+              Video Player
+            </span>
+            <h3 id="video-modal-title" class="text-sm sm:text-base font-bold text-[#F5F1E8] truncate">
+              Featured Video Showcase
+            </h3>
+          </div>
+          <button id="video-close-btn" type="button" class="p-2 rounded-lg text-[#A8ADB7] hover:text-[#F5F1E8] hover:bg-[#252A32] transition-colors shrink-0" aria-label="Close Video Player">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+        <!-- Player Canvas -->
+        <div class="relative bg-black flex-1 flex items-center justify-center aspect-video max-h-[65vh]">
+          <video id="main-video-player" class="w-full h-full max-h-[65vh] object-contain" controls preload="metadata" playsinline></video>
+        </div>
+        <!-- Video Description Bar -->
+        <div class="px-4 sm:px-6 py-3 bg-[#171A20] border-t border-[#353A43]">
+          <p id="video-modal-desc" class="text-xs sm:text-sm text-[#A8ADB7] leading-relaxed"></p>
+        </div>
+      </div>
+    </div>
+
+  </body>
+</html>

@@ -1,0 +1,359 @@
+/* ==========================================================================
+   Karas Ashraf Yaqoub - Portfolio Design System
+   Design Paradigm: Midnight Gold & Ivory (Premium Full-Stack Engineering)
+   ========================================================================== */
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #171A20;
+    --bg-secondary: #1E222A;
+    --card-surface: #252A32;
+    --accent-gold: #E8B84A;
+    --accent-bronze: #B77B37;
+    --text-primary: #F5F1E8;
+    --text-muted: #A8ADB7;
+    --border-subtle: #353A43;
+    --whatsapp-green: #25D366;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  /* Selection color */
+  ::selection {
+    background-color: rgba(232, 184, 74, 0.25);
+    color: #F5F1E8;
+  }
+}
+
+/* Glassmorphism & Panel Utilities */
+.glass-panel {
+  background: rgba(30, 34, 42, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(53, 58, 67, 0.8);
+}
+
+.glass-panel-glow {
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5), 0 0 20px -5px rgba(232, 184, 74, 0.08);
+}
+
+.glass-card-glow {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-card-glow:hover {
+  box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.65), 0 0 24px -4px rgba(232, 184, 74, 0.16);
+  border-color: rgba(232, 184, 74, 0.45);
+}
+
+/* Blueprint Grid Pattern for System Architecture */
+.blueprint-grid {
+  background-size: 24px 24px;
+  background-image: 
+    linear-gradient(to right, rgba(53, 58, 67, 0.35) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(53, 58, 67, 0.35) 1px, transparent 1px);
+}
+
+/* Subtle Ambient Hero Mesh */
+.hero-mesh {
+  background: 
+    radial-gradient(circle at 18% 20%, rgba(232, 184, 74, 0.08) 0%, transparent 48%),
+    radial-gradient(circle at 82% 30%, rgba(183, 123, 55, 0.07) 0%, transparent 52%),
+    radial-gradient(circle at 50% 85%, rgba(23, 26, 32, 0.8) 0%, transparent 60%);
+}
+
+/* ==========================================================================
+   Mobile-First Full-Width Fluid Hero Slider
+   ========================================================================== */
+.hero-slider-container {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.7s ease;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-slide.active {
+  opacity: 1;
+  visibility: visible;
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+}
+
+/* The Media Theater Frame (Full Uncropped Photograph - Full Mobile Width) */
+.hero-media-theater {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  border-radius: 1rem;
+  border: 1px solid rgba(53, 58, 67, 0.85);
+  background: #1E222A;
+  box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.75), 0 0 20px -5px rgba(232, 184, 74, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .hero-media-theater {
+    border-radius: 1.5rem;
+  }
+}
+
+/* Ambient blur backdrop eliminating letterbox voids */
+.hero-media-ambient {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: blur(28px) saturate(1.25);
+  opacity: 0.35;
+  transform: scale(1.15);
+  pointer-events: none;
+}
+
+/* Crisp foreground photo with complete visibility & zero cropping */
+.hero-slide-photo {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 6s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: transform;
+}
+
+.hero-slide.active .hero-slide-photo {
+  transform: scale(1.02);
+}
+
+/* Slide Indicator dots */
+.slider-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background-color: rgba(168, 173, 183, 0.35);
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+
+@media (min-width: 640px) {
+  .slider-dot {
+    width: 10px;
+    height: 10px;
+  }
+}
+
+.slider-dot.active {
+  width: 28px;
+  background-color: var(--accent-gold);
+  box-shadow: 0 0 12px rgba(232, 184, 74, 0.6);
+}
+
+@media (min-width: 640px) {
+  .slider-dot.active {
+    width: 34px;
+  }
+}
+
+/* ==========================================================================
+   Floating WhatsApp Button & Pulse
+   ========================================================================== */
+@keyframes whatsapp-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.65), 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+  70% {
+    box-shadow: 0 0 0 16px rgba(37, 211, 102, 0), 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0), 0 8px 24px rgba(0, 0, 0, 0.45);
+  }
+}
+
+.whatsapp-pulse {
+  animation: whatsapp-pulse 2.2s infinite;
+}
+
+.whatsapp-float-btn {
+  background-color: var(--whatsapp-green);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+}
+
+.whatsapp-float-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 28px rgba(37, 211, 102, 0.55);
+}
+
+/* ==========================================================================
+   Events & Media Gallery Components
+   ========================================================================== */
+.gallery-card {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(232, 184, 74, 0.5);
+  box-shadow: 0 16px 36px -12px rgba(0, 0, 0, 0.7), 0 0 20px -5px rgba(232, 184, 74, 0.15);
+}
+
+.gallery-card:hover .gallery-zoom-target {
+  transform: scale(1.04);
+}
+
+.gallery-zoom-target {
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Video Play Pulse Animation */
+@keyframes play-pulse {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(232, 184, 74, 0.65);
+  }
+  70% {
+    transform: scale(1.08);
+    box-shadow: 0 0 0 14px rgba(232, 184, 74, 0);
+  }
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(232, 184, 74, 0);
+  }
+}
+
+.play-btn-pulse {
+  animation: play-pulse 2.4s infinite;
+}
+
+/* Project Cards */
+.project-card {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(232, 184, 74, 0.45);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.75), 0 0 25px -5px rgba(232, 184, 74, 0.15);
+}
+
+.project-card:hover .project-mockup-img {
+  transform: scale(1.04);
+}
+
+.project-mockup-img {
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Testimonials Certificate Viewer */
+.cert-card {
+  transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cert-card:hover {
+  border-color: rgba(232, 184, 74, 0.5);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.8), 0 0 30px -5px rgba(232, 184, 74, 0.2);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #171A20;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #353A43;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E8B84A;
+}
+
+/* Subtle Pulse for Status Dots */
+@keyframes subtle-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.15);
+  }
+}
+
+.animate-subtle-pulse {
+  animation: subtle-pulse 2.5s infinite ease-in-out;
+}
+
+/* Reveal on scroll base classes */
+.reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+.reveal-on-scroll.is-revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RTL Typography & Direction Enhancements */
+html[dir="rtl"] body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Cairo", "Noto Sans Arabic", sans-serif;
+}
+
+html[dir="rtl"] .font-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+/* Modals */
+.modal-backdrop {
+  background: rgba(15, 17, 22, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .hero-slide-photo {
+    transform: none !important;
+  }
+}
